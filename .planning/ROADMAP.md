@@ -41,7 +41,11 @@ Key deliverables:
 **Goal**: Base widget library wrapping essential Fluent 2 components
 **Depends on**: Phase 1
 **Research**: Unlikely (Fluent 2 docs are comprehensive)
-**Plans**: TBD
+**Plans**: 2 plans
+
+Plans:
+- [ ] 02-01: Display and action widgets (Text, Button)
+- [ ] 02-02: Input widgets (Input, Checkbox, Radio, Dropdown)
 
 Key deliverables:
 - Text/Label widgets
@@ -133,7 +137,7 @@ Key deliverables:
 | Phase | Plans Complete | Status | Completed |
 |-------|----------------|--------|-----------|
 | 1. Foundation | 2/2 | Complete | 2026-01-09 |
-| 2. Core Widgets | 0/TBD | Not started | - |
+| 2. Core Widgets | 0/2 | Not started | - |
 | 3. Layout System | 0/TBD | Not started | - |
 | 4. Form Fields | 0/TBD | Not started | - |
 | 5. Navigation | 0/TBD | Not started | - |
