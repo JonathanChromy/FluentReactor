@@ -61,7 +61,7 @@ Key deliverables:
 **Plans**: 2 plans
 
 Plans:
-- [ ] 03-01: Stack and Container widgets (flex layouts)
+- [x] 03-01: Stack and Container widgets (flex layouts)
 - [ ] 03-02: Grid widget with responsive configuration
 
 Key deliverables:
@@ -142,7 +142,7 @@ Key deliverables:
 |-------|----------------|--------|-----------|
 | 1. Foundation | 2/2 | Complete | 2026-01-09 |
 | 2. Core Widgets | 2/2 | Complete | 2026-01-09 |
-| 3. Layout System | 0/2 | Not started | - |
+| 3. Layout System | 1/2 | In progress | - |
 | 4. Form Fields | 0/TBD | Not started | - |
 | 5. Navigation | 0/TBD | Not started | - |
 | 6. Page Renderer | 0/TBD | Not started | - |
