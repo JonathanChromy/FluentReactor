@@ -48,7 +48,7 @@ export function GridWidget({ config, children }: WidgetProps<GridWidgetConfig>):
 
   // Generate grid-template-columns
   const gridTemplateColumns = typeof columns === 'number'
-    ? epeat(, 1fr)
+    ? `repeat(${columns}, 1fr)`
     : columns
 
   const style: CSSProperties = {

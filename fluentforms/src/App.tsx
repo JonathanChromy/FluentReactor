@@ -10,9 +10,11 @@ import './widgets/RadioGroupWidget'
 import './widgets/DropdownWidget'
 import './widgets/StackWidget'
 import './widgets/ContainerWidget'
+import './widgets/GridWidget'
+import './widgets/GridItemWidget'
 
 /**
- * Demo configuration showing JSON-driven widget rendering with layouts
+ * Demo configuration showing JSON-driven widget rendering with Grid layouts
  */
 const demoConfig: BaseWidgetConfig = {
   id: 'root',
@@ -38,12 +40,12 @@ const demoConfig: BaseWidgetConfig = {
             {
               id: 'description',
               type: 'text',
-              props: { content: 'JSON-configured React forms with layout widgets', size: 400 },
+              props: { content: 'JSON-configured React forms with Grid layout system', size: 400 },
             },
           ],
         },
 
-        // Form section with card styling
+        // Form section with Grid layout
         {
           id: 'form-card',
           type: 'container',
@@ -59,65 +61,129 @@ const demoConfig: BaseWidgetConfig = {
                   type: 'text',
                   props: { content: 'Contact Form', size: 500, weight: 'semibold' },
                 },
+                // 2-column Grid layout for form fields
                 {
-                  id: 'name-input',
-                  type: 'input',
-                  props: { name: 'name', label: 'Full Name', placeholder: 'Enter your name', required: true },
-                },
-                {
-                  id: 'email-input',
-                  type: 'input',
-                  props: { name: 'email', label: 'Email Address', type: 'email', placeholder: 'user@example.com' },
-                },
-                {
-                  id: 'country-dropdown',
-                  type: 'dropdown',
-                  props: {
-                    name: 'country',
-                    label: 'Country',
-                    placeholder: 'Select a country',
-                    options: [
-                      { value: 'us', label: 'United States' },
-                      { value: 'uk', label: 'United Kingdom' },
-                      { value: 'ca', label: 'Canada' },
-                      { value: 'au', label: 'Australia' },
-                    ],
-                  },
-                },
-                {
-                  id: 'contact-preference',
-                  type: 'radio-group',
-                  props: {
-                    name: 'contact',
-                    label: 'Preferred contact method',
-                    options: [
-                      { value: 'email', label: 'Email' },
-                      { value: 'phone', label: 'Phone' },
-                    ],
-                    defaultValue: 'email',
-                    layout: 'horizontal',
-                  },
-                },
-                {
-                  id: 'newsletter-checkbox',
-                  type: 'checkbox',
-                  props: { name: 'newsletter', label: 'Subscribe to newsletter', defaultChecked: true },
-                },
-                // Button row using horizontal stack
-                {
-                  id: 'button-row',
-                  type: 'stack',
-                  props: { direction: 'horizontal', gap: 'sm', justify: 'end' },
+                  id: 'form-grid',
+                  type: 'grid',
+                  props: { columns: 2, gap: 'md' },
                   children: [
                     {
-                      id: 'cancel-btn',
-                      type: 'button',
-                      props: { label: 'Cancel', appearance: 'secondary' },
+                      id: 'first-name',
+                      type: 'input',
+                      props: { name: 'firstName', label: 'First Name', placeholder: 'John', required: true },
                     },
                     {
-                      id: 'submit-btn',
-                      type: 'button',
-                      props: { label: 'Submit', appearance: 'primary' },
+                      id: 'last-name',
+                      type: 'input',
+                      props: { name: 'lastName', label: 'Last Name', placeholder: 'Doe', required: true },
+                    },
+                    // Full-width email field spanning both columns
+                    {
+                      id: 'email-grid-item',
+                      type: 'grid-item',
+                      props: { column: 'span 2' },
+                      children: [
+                        {
+                          id: 'email-input',
+                          type: 'input',
+                          props: { name: 'email', label: 'Email Address', type: 'email', placeholder: 'john.doe@example.com' },
+                        },
+                      ],
+                    },
+                    // Country dropdown spans one column
+                    {
+                      id: 'country-dropdown',
+                      type: 'dropdown',
+                      props: {
+                        name: 'country',
+                        label: 'Country',
+                        placeholder: 'Select a country',
+                        options: [
+                          { value: 'us', label: 'United States' },
+                          { value: 'uk', label: 'United Kingdom' },
+                          { value: 'ca', label: 'Canada' },
+                          { value: 'au', label: 'Australia' },
+                        ],
+                      },
+                    },
+                    // Phone input
+                    {
+                      id: 'phone-input',
+                      type: 'input',
+                      props: { name: 'phone', label: 'Phone Number', placeholder: '+1 (555) 123-4567' },
+                    },
+                    // Full-width message field
+                    {
+                      id: 'message-grid-item',
+                      type: 'grid-item',
+                      props: { column: 'span 2' },
+                      children: [
+                        {
+                          id: 'message-input',
+                          type: 'input',
+                          props: { name: 'message', label: 'Message', placeholder: 'How can we help you?' },
+                        },
+                      ],
+                    },
+                    // Full-width contact preferences
+                    {
+                      id: 'prefs-grid-item',
+                      type: 'grid-item',
+                      props: { column: 'span 2' },
+                      children: [
+                        {
+                          id: 'contact-preference',
+                          type: 'radio-group',
+                          props: {
+                            name: 'contact',
+                            label: 'Preferred contact method',
+                            options: [
+                              { value: 'email', label: 'Email' },
+                              { value: 'phone', label: 'Phone' },
+                            ],
+                            defaultValue: 'email',
+                            layout: 'horizontal',
+                          },
+                        },
+                      ],
+                    },
+                    // Full-width newsletter checkbox and buttons
+                    {
+                      id: 'footer-grid-item',
+                      type: 'grid-item',
+                      props: { column: 'span 2' },
+                      children: [
+                        {
+                          id: 'footer-stack',
+                          type: 'stack',
+                          props: { direction: 'vertical', gap: 'md' },
+                          children: [
+                            {
+                              id: 'newsletter-checkbox',
+                              type: 'checkbox',
+                              props: { name: 'newsletter', label: 'Subscribe to newsletter', defaultChecked: true },
+                            },
+                            // Button row
+                            {
+                              id: 'button-row',
+                              type: 'stack',
+                              props: { direction: 'horizontal', gap: 'sm', justify: 'end' },
+                              children: [
+                                {
+                                  id: 'cancel-btn',
+                                  type: 'button',
+                                  props: { label: 'Cancel', appearance: 'secondary' },
+                                },
+                                {
+                                  id: 'submit-btn',
+                                  type: 'button',
+                                  props: { label: 'Submit', appearance: 'primary' },
+                                },
+                              ],
+                            },
+                          ],
+                        },
+                      ],
                     },
                   ],
                 },
