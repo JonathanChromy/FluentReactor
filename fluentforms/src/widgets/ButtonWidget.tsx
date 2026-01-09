@@ -1,0 +1,49 @@
+import { Button } from '@fluentui/react-components'
+import type { BaseWidgetConfig, WidgetProps } from '../types'
+import { widgetRegistry } from '../lib'
+
+/**
+ * Configuration for ButtonWidget
+ */
+export interface ButtonWidgetConfig extends BaseWidgetConfig {
+  type: 'button'
+  props: {
+    label: string
+    appearance?: 'secondary' | 'primary' | 'outline' | 'subtle' | 'transparent'
+    size?: 'small' | 'medium' | 'large'
+    icon?: string  // For future icon support
+    disabled?: boolean
+    onClick?: string  // Action identifier for future event system
+  }
+}
+
+/**
+ * ButtonWidget - Displays a button using Fluent UI Button component
+ */
+export function ButtonWidget({ config }: WidgetProps<ButtonWidgetConfig>) {
+  const { label, appearance, size, disabled } = config.props
+
+  const handleClick = () => {
+    // Future: dispatch action based on config.props.onClick
+    console.log(`Button "${config.id}" clicked`)
+  }
+
+  return (
+    <Button
+      appearance={appearance}
+      size={size}
+      disabled={disabled}
+      onClick={handleClick}
+    >
+      {label}
+    </Button>
+  )
+}
+
+// Register the widget
+widgetRegistry.register(ButtonWidget, {
+  type: 'button',
+  displayName: 'Button',
+  description: 'Interactive button with configurable appearance and size',
+  category: 'action',
+})
