@@ -11,7 +11,7 @@ None (greenfield React/TypeScript project)
 ## Phases
 
 - [x] **Phase 1: Foundation** - Project scaffold, Fluent 2 setup, widget architecture
-- [ ] **Phase 2: Core Widgets** - Base widget library wrapping Fluent 2 components
+- [x] **Phase 2: Core Widgets** - Base widget library wrapping Fluent 2 components
 - [ ] **Phase 3: Layout System** - Grid, containers, and responsive layout configuration
 - [ ] **Phase 4: Form Fields** - Form field widgets with validation and state management
 - [ ] **Phase 5: Navigation** - Top nav, side nav, breadcrumbs, routing configuration
@@ -45,7 +45,7 @@ Key deliverables:
 
 Plans:
 - [x] 02-01: Display and action widgets (Text, Button)
-- [ ] 02-02: Input widgets (Input, Checkbox, Radio, Dropdown)
+- [x] 02-02: Input widgets (Input, Checkbox, Radio, Dropdown)
 
 Key deliverables:
 - Text/Label widgets
@@ -137,7 +137,7 @@ Key deliverables:
 | Phase | Plans Complete | Status | Completed |
 |-------|----------------|--------|-----------|
 | 1. Foundation | 2/2 | Complete | 2026-01-09 |
-| 2. Core Widgets | 1/2 | In progress | - |
+| 2. Core Widgets | 2/2 | Complete | 2026-01-09 |
 | 3. Layout System | 0/TBD | Not started | - |
 | 4. Form Fields | 0/TBD | Not started | - |
 | 5. Navigation | 0/TBD | Not started | - |
