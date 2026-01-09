@@ -1,0 +1,138 @@
+# Roadmap: FluentForms
+
+## Overview
+
+Build a JSON-configured React frontend framework leveraging Microsoft Fluent 2 components. Starting with project scaffolding and core widget architecture, progressing through layout systems, form configuration, navigation, and API integration, culminating in theming and documentation for both human engineers and AI agents.
+
+## Domain Expertise
+
+None (greenfield React/TypeScript project)
+
+## Phases
+
+- [ ] **Phase 1: Foundation** - Project scaffold, Fluent 2 setup, widget architecture
+- [ ] **Phase 2: Core Widgets** - Base widget library wrapping Fluent 2 components
+- [ ] **Phase 3: Layout System** - Grid, containers, and responsive layout configuration
+- [ ] **Phase 4: Form Fields** - Form field widgets with validation and state management
+- [ ] **Phase 5: Navigation** - Top nav, side nav, breadcrumbs, routing configuration
+- [ ] **Phase 6: Page Renderer** - JSON-driven page/view rendering engine
+- [ ] **Phase 7: API Integration** - GraphQL data fetching, internal/external API patterns
+- [ ] **Phase 8: Theming** - Multiple themes, dark mode, custom widget support
+
+## Phase Details
+
+### Phase 1: Foundation
+**Goal**: Project scaffold with Fluent 2 integration and widget architecture patterns
+**Depends on**: Nothing (first phase)
+**Research**: Unlikely (established patterns)
+**Plans**: TBD
+
+Key deliverables:
+- React + TypeScript project setup (Vite or Next.js)
+- @fluentui/react-components integration
+- Widget base interface and registry pattern
+- JSON schema foundation for widget configuration
+
+### Phase 2: Core Widgets
+**Goal**: Base widget library wrapping essential Fluent 2 components
+**Depends on**: Phase 1
+**Research**: Unlikely (Fluent 2 docs are comprehensive)
+**Plans**: TBD
+
+Key deliverables:
+- Text/Label widgets
+- Button widgets (primary, secondary, icon)
+- Input widgets (text, number, date)
+- Selection widgets (dropdown, checkbox, radio)
+- Widget catalog/documentation
+
+### Phase 3: Layout System
+**Goal**: Grid and layout components for structured form placement
+**Depends on**: Phase 2
+**Research**: Unlikely (CSS Grid/Flexbox patterns)
+**Plans**: TBD
+
+Key deliverables:
+- Grid container with configurable columns/rows
+- Stack/Flex layout components
+- Responsive breakpoint configuration
+- Spacing and alignment options
+
+### Phase 4: Form Fields
+**Goal**: Complete form field system with validation and state
+**Depends on**: Phase 2, Phase 3
+**Research**: Likely (form library selection)
+**Research topics**: React Hook Form vs Formik vs custom, validation schemas (Zod/Yup)
+**Plans**: TBD
+
+Key deliverables:
+- Form field wrapper with labels, hints, errors
+- Validation rule configuration (JSON-defined)
+- Form state management integration
+- Field groups and conditional fields
+
+### Phase 5: Navigation
+**Goal**: Configurable navigation components
+**Depends on**: Phase 2
+**Research**: Unlikely (Fluent 2 nav components exist)
+**Plans**: TBD
+
+Key deliverables:
+- Top navigation bar configuration
+- Side navigation/menu configuration
+- Breadcrumb configuration
+- Pivot/tab configuration for multi-section forms
+- Routing integration
+
+### Phase 6: Page Renderer
+**Goal**: JSON-driven page rendering engine
+**Depends on**: Phase 3, Phase 4, Phase 5
+**Research**: Unlikely (internal patterns)
+**Plans**: TBD
+
+Key deliverables:
+- Page schema definition
+- JSON page configuration parser
+- Widget instantiation from config
+- Page-level state and context
+- Error boundaries and loading states
+
+### Phase 7: API Integration
+**Goal**: Data fetching and mutation patterns
+**Depends on**: Phase 6
+**Research**: Likely (GraphQL client setup)
+**Research topics**: Apollo vs urql vs TanStack Query, code generation for types
+**Plans**: TBD
+
+Key deliverables:
+- GraphQL client integration
+- Data-bound widget configuration
+- Mutation/action configuration
+- Internal API (widget-to-widget communication)
+- External API/service integration patterns
+
+### Phase 8: Theming
+**Goal**: Theme customization and dark mode support
+**Depends on**: Phase 2
+**Research**: Unlikely (Fluent 2 theming built-in)
+**Plans**: TBD
+
+Key deliverables:
+- Theme provider configuration
+- Light/dark mode switching
+- Custom theme creation
+- Widget-level style overrides
+- Custom widget registration pattern
+
+## Progress
+
+| Phase | Plans Complete | Status | Completed |
+|-------|----------------|--------|-----------|
+| 1. Foundation | 0/TBD | Not started | - |
+| 2. Core Widgets | 0/TBD | Not started | - |
+| 3. Layout System | 0/TBD | Not started | - |
+| 4. Form Fields | 0/TBD | Not started | - |
+| 5. Navigation | 0/TBD | Not started | - |
+| 6. Page Renderer | 0/TBD | Not started | - |
+| 7. API Integration | 0/TBD | Not started | - |
+| 8. Theming | 0/TBD | Not started | - |
