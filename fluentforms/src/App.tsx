@@ -8,143 +8,137 @@ import './widgets/InputWidget'
 import './widgets/CheckboxWidget'
 import './widgets/RadioGroupWidget'
 import './widgets/DropdownWidget'
+import './widgets/StackWidget'
+import './widgets/ContainerWidget'
 
 /**
- * Demo configuration showing JSON-driven widget rendering
+ * Demo configuration showing JSON-driven widget rendering with layouts
  */
-const demoConfig: BaseWidgetConfig[] = [
-  // Header section
-  {
-    id: 'heading',
-    type: 'text',
-    props: { content: 'FluentForms Demo', size: 700, weight: 'bold' },
-  },
-  {
-    id: 'description',
-    type: 'text',
-    props: { content: 'JSON-configured React forms powered by Fluent UI', size: 400 },
-  },
+const demoConfig: BaseWidgetConfig = {
+  id: 'root',
+  type: 'container',
+  props: { maxWidth: 'md', padding: 'lg', margin: 'auto' },
+  children: [
+    {
+      id: 'main-stack',
+      type: 'stack',
+      props: { direction: 'vertical', gap: 'lg' },
+      children: [
+        // Header section
+        {
+          id: 'header',
+          type: 'stack',
+          props: { direction: 'vertical', gap: 'xs' },
+          children: [
+            {
+              id: 'heading',
+              type: 'text',
+              props: { content: 'FluentForms Demo', size: 700, weight: 'bold' },
+            },
+            {
+              id: 'description',
+              type: 'text',
+              props: { content: 'JSON-configured React forms with layout widgets', size: 400 },
+            },
+          ],
+        },
 
-  // Display widgets section
-  {
-    id: 'display-header',
-    type: 'text',
-    props: { content: 'Display Widgets', size: 500, weight: 'semibold' },
-  },
-  {
-    id: 'sample-text',
-    type: 'text',
-    props: { content: 'This is a text widget with italic styling', italic: true },
-  },
+        // Form section with card styling
+        {
+          id: 'form-card',
+          type: 'container',
+          props: { padding: 'md', background: 'subtle', border: true, borderRadius: 'md' },
+          children: [
+            {
+              id: 'form-stack',
+              type: 'stack',
+              props: { direction: 'vertical', gap: 'md' },
+              children: [
+                {
+                  id: 'form-title',
+                  type: 'text',
+                  props: { content: 'Contact Form', size: 500, weight: 'semibold' },
+                },
+                {
+                  id: 'name-input',
+                  type: 'input',
+                  props: { name: 'name', label: 'Full Name', placeholder: 'Enter your name', required: true },
+                },
+                {
+                  id: 'email-input',
+                  type: 'input',
+                  props: { name: 'email', label: 'Email Address', type: 'email', placeholder: 'user@example.com' },
+                },
+                {
+                  id: 'country-dropdown',
+                  type: 'dropdown',
+                  props: {
+                    name: 'country',
+                    label: 'Country',
+                    placeholder: 'Select a country',
+                    options: [
+                      { value: 'us', label: 'United States' },
+                      { value: 'uk', label: 'United Kingdom' },
+                      { value: 'ca', label: 'Canada' },
+                      { value: 'au', label: 'Australia' },
+                    ],
+                  },
+                },
+                {
+                  id: 'contact-preference',
+                  type: 'radio-group',
+                  props: {
+                    name: 'contact',
+                    label: 'Preferred contact method',
+                    options: [
+                      { value: 'email', label: 'Email' },
+                      { value: 'phone', label: 'Phone' },
+                    ],
+                    defaultValue: 'email',
+                    layout: 'horizontal',
+                  },
+                },
+                {
+                  id: 'newsletter-checkbox',
+                  type: 'checkbox',
+                  props: { name: 'newsletter', label: 'Subscribe to newsletter', defaultChecked: true },
+                },
+                // Button row using horizontal stack
+                {
+                  id: 'button-row',
+                  type: 'stack',
+                  props: { direction: 'horizontal', gap: 'sm', justify: 'end' },
+                  children: [
+                    {
+                      id: 'cancel-btn',
+                      type: 'button',
+                      props: { label: 'Cancel', appearance: 'secondary' },
+                    },
+                    {
+                      id: 'submit-btn',
+                      type: 'button',
+                      props: { label: 'Submit', appearance: 'primary' },
+                    },
+                  ],
+                },
+              ],
+            },
+          ],
+        },
 
-  // Action widgets section
-  {
-    id: 'action-header',
-    type: 'text',
-    props: { content: 'Action Widgets', size: 500, weight: 'semibold' },
-  },
-  {
-    id: 'primary-btn',
-    type: 'button',
-    props: { label: 'Primary Action', appearance: 'primary' },
-  },
-  {
-    id: 'secondary-btn',
-    type: 'button',
-    props: { label: 'Secondary', appearance: 'secondary' },
-  },
-
-  // Input widgets section
-  {
-    id: 'input-header',
-    type: 'text',
-    props: { content: 'Input Widgets', size: 500, weight: 'semibold' },
-  },
-  {
-    id: 'text-input',
-    type: 'input',
-    props: { 
-      name: 'username', 
-      label: 'Username', 
-      placeholder: 'Enter your username',
-      required: true,
-    },
-  },
-  {
-    id: 'email-input',
-    type: 'input',
-    props: { 
-      name: 'email', 
-      label: 'Email Address', 
-      type: 'email',
-      placeholder: 'user@example.com',
-    },
-  },
-  {
-    id: 'password-input',
-    type: 'input',
-    props: { 
-      name: 'password', 
-      label: 'Password', 
-      type: 'password',
-      placeholder: 'Enter password',
-    },
-  },
-  {
-    id: 'newsletter-checkbox',
-    type: 'checkbox',
-    props: { 
-      name: 'newsletter', 
-      label: 'Subscribe to newsletter',
-      defaultChecked: true,
-    },
-  },
-  {
-    id: 'contact-preference',
-    type: 'radio-group',
-    props: { 
-      name: 'contact', 
-      label: 'Preferred contact method',
-      options: [
-        { value: 'email', label: 'Email' },
-        { value: 'phone', label: 'Phone' },
-        { value: 'sms', label: 'SMS' },
+        // Footer showing unknown widget fallback
+        {
+          id: 'unknown-widget',
+          type: 'future-widget',
+          props: { some: 'config' },
+        },
       ],
-      defaultValue: 'email',
     },
-  },
-  {
-    id: 'country-dropdown',
-    type: 'dropdown',
-    props: { 
-      name: 'country', 
-      label: 'Country',
-      placeholder: 'Select a country',
-      options: [
-        { value: 'us', label: 'United States' },
-        { value: 'uk', label: 'United Kingdom' },
-        { value: 'ca', label: 'Canada' },
-        { value: 'au', label: 'Australia' },
-      ],
-    },
-  },
-
-  // Unknown widget for fallback demo
-  {
-    id: 'unknown-widget',
-    type: 'future-widget',
-    props: { some: 'config' },
-  },
-]
+  ],
+}
 
 function App() {
-  return (
-    <div style={{ padding: '2rem', display: 'flex', flexDirection: 'column', gap: '1rem', maxWidth: '600px' }}>
-      {demoConfig.map((config) => (
-        <WidgetRenderer key={config.id} config={config} />
-      ))}
-    </div>
-  )
+  return <WidgetRenderer config={demoConfig} />
 }
 
 export default App
