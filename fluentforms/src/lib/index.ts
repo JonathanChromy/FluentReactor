@@ -1,2 +1,2 @@
 // Utilities and helpers - barrel export
-export {}
+export { widgetRegistry } from './widget-registry'
