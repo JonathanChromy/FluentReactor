@@ -28,7 +28,7 @@ None (greenfield React/TypeScript project)
 **Plans**: 2 plans
 
 Plans:
-- [ ] 01-01: Project setup with Vite + React + Fluent UI v9
+- [x] 01-01: Project setup with Vite + React + Fluent UI v9
 - [ ] 01-02: Widget architecture (types, registry, renderer)
 
 Key deliverables:
@@ -132,7 +132,7 @@ Key deliverables:
 
 | Phase | Plans Complete | Status | Completed |
 |-------|----------------|--------|-----------|
-| 1. Foundation | 0/2 | Planned | - |
+| 1. Foundation | 1/2 | In progress | - |
 | 2. Core Widgets | 0/TBD | Not started | - |
 | 3. Layout System | 0/TBD | Not started | - |
 | 4. Form Fields | 0/TBD | Not started | - |
