@@ -1,2 +1,2 @@
 // Widget components - barrel export
-export {}
+export { WidgetRenderer } from './WidgetRenderer'
