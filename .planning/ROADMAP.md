@@ -136,14 +136,18 @@ Key deliverables:
 **Depends on**: Phase 6
 **Research**: Likely (GraphQL client setup)
 **Research topics**: Apollo vs urql vs TanStack Query, code generation for types
-**Plans**: TBD
+**Plans**: 1 plan
+
+Plans:
+- [ ] 07-01: Action registry, event handlers, and async data loading
 
 Key deliverables:
-- GraphQL client integration
-- Data-bound widget configuration
-- Mutation/action configuration
-- Internal API (widget-to-widget communication)
-- External API/service integration patterns
+- Action registry for button/form handlers
+- Event context for cross-widget communication
+- Built-in actions (navigation, form submission, logging)
+- Async data loading hook (useAsyncData)
+- Demo with simulated API calls
+- Architecture prepared for GraphQL client (future)
 
 ### Phase 8: Theming
 **Goal**: Theme customization and dark mode support
@@ -168,5 +172,5 @@ Key deliverables:
 | 4. Form Fields | 2/2 | Complete | 2026-01-09 |
 | 5. Navigation | 2/2 | Complete | 2026-01-10 |
 | 6. Page Renderer | 1/1 | Complete | 2026-01-10 |
-| 7. API Integration | 0/TBD | Not started | - |
+| 7. API Integration | 0/1 | Planned | - |
 | 8. Theming | 0/TBD | Not started | - |
