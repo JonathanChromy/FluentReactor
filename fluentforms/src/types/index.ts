@@ -7,3 +7,7 @@ export type {
   WidgetMetadata,
   WidgetRegistryEntry,
 } from './widget'
+
+export type {
+  PageConfig,
+} from './page'
