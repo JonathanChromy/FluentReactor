@@ -14,6 +14,9 @@ import './widgets/GridWidget'
 import './widgets/GridItemWidget'
 import './widgets/FormWidget'
 import './widgets/FieldWidget'
+import './widgets/TopNavWidget'
+import './widgets/BreadcrumbWidget'
+import './widgets/PivotWidget'
 
 /**
  * Demo configuration showing JSON-driven widget rendering with Grid layouts
@@ -44,6 +47,74 @@ const demoConfig: BaseWidgetConfig = {
               id: 'description',
               type: 'text',
               props: { content: 'JSON-configured React forms with Field wrappers for validation', size: 400 },
+            },
+          ],
+        },
+
+        // Navigation examples
+        {
+          id: 'navigation-section',
+          type: 'stack',
+          props: { direction: 'vertical', gap: 'sm' },
+          children: [
+            {
+              id: 'navigation-title',
+              type: 'text',
+              props: { content: 'Navigation Widgets', size: 500, weight: 'semibold' },
+            },
+            {
+              id: 'navigation-description',
+              type: 'text',
+              props: {
+                content: 'Examples of top navigation, breadcrumb trail, and pivot tabs',
+                size: 300,
+              },
+            },
+            {
+              id: 'navigation-card',
+              type: 'container',
+              props: { padding: 'md', background: 'subtle', border: true, borderRadius: 'md' },
+              children: [
+                {
+                  id: 'top-nav-demo',
+                  type: 'top-nav',
+                  props: {
+                    defaultSelectedKey: 'home',
+                    appearance: 'neutral',
+                    items: [
+                      { id: 'home', label: 'Home' },
+                      { id: 'products', label: 'Products' },
+                      { id: 'pricing', label: 'Pricing' },
+                      { id: 'about', label: 'About' },
+                    ],
+                  },
+                },
+                {
+                  id: 'breadcrumb-demo',
+                  type: 'breadcrumb',
+                  props: {
+                    maxDisplayedItems: 4,
+                    items: [
+                      { id: 'root', label: 'Home', href: '#/' },
+                      { id: 'library', label: 'Library', href: '#/library' },
+                      { id: 'category', label: 'Category', href: '#/library/category' },
+                      { id: 'item', label: 'Item Details' },
+                    ],
+                  },
+                },
+                {
+                  id: 'pivot-demo',
+                  type: 'pivot',
+                  props: {
+                    defaultSelectedKey: 'overview',
+                    items: [
+                      { id: 'overview', label: 'Overview' },
+                      { id: 'details', label: 'Details' },
+                      { id: 'activity', label: 'Activity' },
+                    ],
+                  },
+                },
+              ],
             },
           ],
         },
