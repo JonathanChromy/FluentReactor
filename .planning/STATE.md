@@ -5,14 +5,14 @@
 See: .planning/PROJECT.md (updated 2026-01-09)
 
 **Core value:** Enable rapid creation of enterprise-quality forms and screens through JSON configuration that's equally intuitive for humans and AI agents.
-**Current focus:** Phase 2 — Core Widgets
+**Current focus:** Phase 4 — Form Fields
 
 ## Current Position
 
-Phase: 3 of 8 (Layout System)
-Plan: 2 of 2 in current phase
-Status: Phase complete
-Last activity: 2026-01-09 — Completed 03-02-PLAN.md
+Phase: 4 of 8 (Form Fields)
+Plan: 1 of 2 in current phase
+Status: Planned, ready to execute
+Last activity: 2026-01-09 — Created 04-01-PLAN.md and 04-02-PLAN.md
 
 Progress: ██████░░░░ 38%
 
@@ -28,10 +28,12 @@ Progress: ██████░░░░ 38%
 | Phase | Plans | Total | Avg/Plan |
 |-------|-------|-------|----------|
 | 1. Foundation | 2 | ~30 min | ~15 min |
+| 2. Core Widgets | 2 | ~20 min | ~10 min |
+| 3. Layout System | 2 | ~14 min | ~7 min |
 
 **Recent Trend:**
 - Last 5 plans: 02-01, 02-02, 03-01, 03-02
-- Trend: Steady
+- Trend: Steady, improving
 
 ## Accumulated Context
 
@@ -45,6 +47,7 @@ Recent decisions affecting current work:
 - Error boundaries per-widget (prevents cascade failures)
 - Spacing tokens: none=0, xs=4px, sm=8px, md=16px, lg=24px, xl=32px
 - Grid columns: number for repeat(N, 1fr), string for custom template
+- **React Hook Form + Zod for form state/validation** (TypeScript-first, performant)
 
 ### Deferred Issues
 
@@ -57,5 +60,5 @@ None yet.
 ## Session Continuity
 
 Last session: 2026-01-09
-Stopped at: Phase 3 complete, ready to plan Phase 4
-Resume file: None
+Stopped at: Phase 4 planned, ready to execute 04-01-PLAN.md
+Resume file: .planning/phases/04-form-fields/04-01-PLAN.md
