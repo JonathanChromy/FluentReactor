@@ -1,6 +1,6 @@
 import { Button } from '@fluentui/react-components'
 import type { BaseWidgetConfig, WidgetProps } from '../types'
-import { widgetRegistry } from '../lib'
+import { widgetRegistry, actionRegistry, useNavigation } from '../lib'
 
 /**
  * Configuration for ButtonWidget
@@ -14,7 +14,9 @@ export interface ButtonWidgetConfig extends BaseWidgetConfig {
     icon?: string  // For future icon support
     disabled?: boolean
     type?: 'button' | 'submit' | 'reset'
-    onClick?: string  // Action identifier for future event system
+    onClick?: string  // Action identifier
+    action?: string  // Action identifier (alias for onClick)
+    actionData?: unknown  // Data to pass to action
   }
 }
 
@@ -22,11 +24,20 @@ export interface ButtonWidgetConfig extends BaseWidgetConfig {
  * ButtonWidget - Displays a button using Fluent UI Button component
  */
 export function ButtonWidget({ config }: WidgetProps<ButtonWidgetConfig>) {
-  const { label, appearance, size, disabled, type } = config.props
+  const { label, appearance, size, disabled, type, onClick, action, actionData } = config.props
+  const { navigate } = useNavigation()
 
   const handleClick = () => {
-    // Future: dispatch action based on config.props.onClick
-    console.log(`Button "${config.id}" clicked`)
+    const actionName = action || onClick
+    
+    if (actionName) {
+      actionRegistry.execute(actionName, { 
+        data: actionData, 
+        navigate 
+      })
+    } else {
+      console.log(`Button "${config.id}" clicked`)
+    }
   }
 
   return (

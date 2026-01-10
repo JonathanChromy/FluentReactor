@@ -1,7 +1,7 @@
 import { FormProvider, useForm, useWatch } from 'react-hook-form'
 import type { BaseWidgetConfig, WidgetProps } from '../types'
 import { WidgetRenderer } from './WidgetRenderer'
-import { widgetRegistry } from '../lib'
+import { widgetRegistry, actionRegistry, useNavigation } from '../lib'
 
 /**
  * Configuration for FormWidget
@@ -9,7 +9,7 @@ import { widgetRegistry } from '../lib'
 export interface FormWidgetConfig extends BaseWidgetConfig {
   type: 'form'
   props: {
-    /** Optional identifier for the submit action */
+    /** Action to execute on form submission */
     onSubmit?: string
     /** Default values for the form */
     defaultValues?: Record<string, unknown>
@@ -23,14 +23,20 @@ export interface FormWidgetConfig extends BaseWidgetConfig {
  */
 export function FormWidget({ config }: WidgetProps<FormWidgetConfig>) {
   const { onSubmit, defaultValues, debug } = config.props
+  const { navigate } = useNavigation()
 
   const form = useForm({ defaultValues })
   const values = useWatch({ control: form.control })
 
   const handleSubmit = form.handleSubmit((data) => {
-    const actionLabel = onSubmit ? ` (${onSubmit})` : ''
-    // Temporary console log for demo purposes; future phases can route actions
-    console.log(`Form "${config.id}" submitted${actionLabel}:`, data)
+    if (onSubmit) {
+      actionRegistry.execute(onSubmit, { 
+        formData: data, 
+        navigate 
+      })
+    } else {
+      console.log(`Form "${config.id}" submitted:`, data)
+    }
   })
 
   return (
