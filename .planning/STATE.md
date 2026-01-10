@@ -8,11 +8,10 @@ See: .planning/PROJECT.md (updated 2026-01-09)
 **Current focus:** Phase 8 — Theming and Documentation
 
 ## Current Position
-
-Phase: 7 of 8 (API Integration)
+Phase: 8 of 8 (Theming)
 Plan: 1 of 1 in current phase
-Status: Complete
-Last activity: 2026-01-10 — Completed 07-01-PLAN.md (action registry, async data, widget actions)
+Status: Planned, ready to execute
+Last activity: 2026-01-10 — Created 08-01-PLAN.md (theming plan)
 
 Progress: █████████░ 87.5%
 
@@ -74,7 +73,6 @@ None yet.
 None yet.
 
 ## Session Continuity
-
 Last session: 2026-01-10
-Stopped at: Completed Phase 7 (API Integration); ready for Phase 8 (Theming)
-Resume file: .planning/phases/07-api-integration/07-01-SUMMARY.md
+Stopped at: Created 08-01-PLAN.md; ready to execute theming plan
+Resume file: .planning/phases/08-theming/08-01-PLAN.md
