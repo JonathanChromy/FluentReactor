@@ -1,6 +1,6 @@
-import { Text } from '@fluentui/react-components'
-import type { BaseWidgetConfig } from './types'
-import { WidgetRenderer, NavigationProviderWidget } from './widgets'
+import type { BaseWidgetConfig, PageConfig } from './types'
+import { NavigationProviderWidget } from './widgets'
+import { PageRenderer } from './pages'
 import { useNavigation } from './lib/navigation'
 
 // Import widgets to trigger registration
@@ -22,156 +22,144 @@ import './widgets/PivotWidget'
 import './widgets/SideNavWidget'
 
 /**
- * Demo configuration showing JSON-driven widget rendering with Grid layouts
- * and Field wrapper for form field structure
+ * Page definitions - each page is a complete widget tree
  */
-const demoConfig: BaseWidgetConfig = {
-  id: 'root',
-  type: 'container',
-  props: { maxWidth: 'lg', padding: 'lg', margin: 'auto' },
-  children: [
-    {
-      id: 'main-stack',
-      type: 'stack',
-      props: { direction: 'vertical', gap: 'lg' },
+const PAGES: Record<string, PageConfig> = {
+  '/overview': {
+    id: 'overview-page',
+    title: 'Overview',
+    path: '/overview',
+    description: 'Overview of FluentForms capabilities',
+    layout: {
+      id: 'overview-root',
+      type: 'container',
+      props: { maxWidth: 'lg', padding: 'lg', margin: 'auto' },
       children: [
-        // Header section
         {
-          id: 'header',
+          id: 'overview-stack',
           type: 'stack',
-          props: { direction: 'vertical', gap: 'xs' },
+          props: { direction: 'vertical', gap: 'lg' },
           children: [
             {
-              id: 'heading',
-              type: 'text',
-              props: { content: 'FluentForms Demo', size: 700, weight: 'bold' },
+              id: 'overview-header',
+              type: 'stack',
+              props: { direction: 'vertical', gap: 'xs' },
+              children: [
+                {
+                  id: 'overview-heading',
+                  type: 'text',
+                  props: { content: 'FluentForms Overview', size: 700, weight: 'bold' },
+                },
+                {
+                  id: 'overview-description',
+                  type: 'text',
+                  props: {
+                    content: 'JSON-configured React forms with navigation and validation',
+                    size: 400,
+                  },
+                },
+              ],
             },
             {
-              id: 'description',
-              type: 'text',
-              props: { content: 'JSON-configured React forms with navigation and validation', size: 400 },
-            },
-          ],
-        },
-
-        // Navigation examples
-        {
-          id: 'navigation-section',
-          type: 'stack',
-          props: { direction: 'vertical', gap: 'sm' },
-          children: [
-            {
-              id: 'navigation-title',
-              type: 'text',
-              props: { content: 'Navigation Widgets', size: 500, weight: 'semibold' },
-            },
-            {
-              id: 'navigation-description',
-              type: 'text',
-              props: {
-                content: 'Top nav, breadcrumb, pivot, and side nav wired to navigation context',
-                size: 300,
-              },
-            },
-            {
-              id: 'navigation-card',
+              id: 'overview-card',
               type: 'container',
               props: { padding: 'md', background: 'subtle', border: true, borderRadius: 'md' },
               children: [
                 {
-                  id: 'top-nav-demo',
-                  type: 'top-nav',
-                  props: {
-                    defaultSelectedKey: '/overview',
-                    appearance: 'neutral',
-                    items: [
-                      { id: '/overview', label: 'Overview' },
-                      { id: '/forms', label: 'Forms' },
-                      { id: '/layouts', label: 'Layouts' },
-                    ],
-                  },
-                },
-                {
-                  id: 'breadcrumb-demo',
-                  type: 'breadcrumb',
-                  props: {
-                    maxDisplayedItems: 4,
-                    items: [
-                      { id: 'root', label: 'Home', href: '#/' },
-                      { id: 'product', label: 'Product', href: '#/product' },
-                      { id: 'feature', label: 'Navigation', href: '#/product/navigation' },
-                      { id: 'details', label: 'Demo' },
-                    ],
-                  },
-                },
-                {
-                  id: 'pivot-demo',
-                  type: 'pivot',
-                  props: {
-                    defaultSelectedKey: 'overview',
-                    items: [
-                      { id: 'overview', label: 'Overview' },
-                      { id: 'details', label: 'Details' },
-                      { id: 'activity', label: 'Activity' },
-                    ],
-                  },
-                },
-                {
-                  id: 'side-nav-demo',
-                  type: 'side-nav',
-                  props: {
-                    items: [
-                      { id: 'overview', label: 'Overview', path: '/overview' },
-                      {
-                        id: 'forms',
-                        label: 'Forms',
-                        path: '/forms',
-                        children: [
-                          { id: 'builder', label: 'Form Builder', path: '/forms/builder' },
-                          { id: 'submissions', label: 'Submissions', path: '/forms/submissions' },
-                        ],
+                  id: 'overview-content',
+                  type: 'stack',
+                  props: { direction: 'vertical', gap: 'md' },
+                  children: [
+                    {
+                      id: 'overview-intro',
+                      type: 'text',
+                      props: {
+                        content: 'Enable rapid creation of enterprise-quality forms through JSON configuration.',
+                        size: 400,
                       },
-                      { id: 'layouts', label: 'Layouts', path: '/layouts' },
-                    ],
-                  },
+                    },
+                    {
+                      id: 'features-title',
+                      type: 'text',
+                      props: { content: 'Key Features:', size: 500, weight: 'semibold' },
+                    },
+                    {
+                      id: 'features-list',
+                      type: 'stack',
+                      props: { direction: 'vertical', gap: 'sm' },
+                      children: [
+                        {
+                          id: 'feature-1',
+                          type: 'text',
+                          props: { content: '• Navigation widgets (TopNav, Breadcrumb, Pivot, SideNav)', size: 300 },
+                        },
+                        {
+                          id: 'feature-2',
+                          type: 'text',
+                          props: { content: '• Form fields with validation (React Hook Form + Zod)', size: 300 },
+                        },
+                        {
+                          id: 'feature-3',
+                          type: 'text',
+                          props: { content: '• Layout widgets (Stack, Grid, Container)', size: 300 },
+                        },
+                        {
+                          id: 'feature-4',
+                          type: 'text',
+                          props: { content: '• Widget registry with error boundaries', size: 300 },
+                        },
+                      ],
+                    },
+                  ],
                 },
               ],
             },
           ],
         },
+      ],
+    },
+  },
 
-        // Form section with Grid layout
+  '/forms': {
+    id: 'forms-page',
+    title: 'Forms',
+    path: '/forms',
+    description: 'Interactive form demonstration',
+    layout: {
+      id: 'forms-root',
+      type: 'container',
+      props: { maxWidth: 'lg', padding: 'lg', margin: 'auto' },
+      children: [
         {
-          id: 'form-card',
-          type: 'container',
-          props: { padding: 'md', background: 'subtle', border: true, borderRadius: 'md' },
+          id: 'forms-stack',
+          type: 'stack',
+          props: { direction: 'vertical', gap: 'lg' },
           children: [
             {
-              id: 'contact-form',
-              type: 'form',
-              props: {
-                defaultValues: {
-                  firstName: 'John',
-                  lastName: 'Doe',
-                  country: 'us',
-                  contact: 'email',
-                  newsletter: true,
-                },
-                onSubmit: 'contact-submit',
-                debug: true,
-              },
+              id: 'forms-header',
+              type: 'text',
+              props: { content: 'Contact Form Demo', size: 700, weight: 'bold' },
+            },
+            {
+              id: 'form-card',
+              type: 'container',
+              props: { padding: 'md', background: 'subtle', border: true, borderRadius: 'md' },
               children: [
                 {
-                  id: 'form-stack',
-                  type: 'stack',
-                  props: { direction: 'vertical', gap: 'md' },
-                  children: [
-                    {
-                      id: 'form-title',
-                      type: 'text',
-                      props: { content: 'Contact Form', size: 500, weight: 'semibold' },
+                  id: 'contact-form',
+                  type: 'form',
+                  props: {
+                    defaultValues: {
+                      firstName: 'John',
+                      lastName: 'Doe',
+                      country: 'us',
+                      contact: 'email',
+                      newsletter: true,
                     },
-                    // 2-column Grid layout for form fields
+                    onSubmit: 'contact-submit',
+                    debug: true,
+                  },
+                  children: [
                     {
                       id: 'form-grid',
                       type: 'grid',
@@ -187,7 +175,6 @@ const demoConfig: BaseWidgetConfig = {
                           type: 'input',
                           props: { name: 'lastName', label: 'Last Name', placeholder: 'Doe', required: true },
                         },
-                        // Full-width email field with Field wrapper showing hint
                         {
                           id: 'email-grid-item',
                           type: 'grid-item',
@@ -207,7 +194,6 @@ const demoConfig: BaseWidgetConfig = {
                             },
                           ],
                         },
-                        // Country dropdown spans one column
                         {
                           id: 'country-dropdown',
                           type: 'dropdown',
@@ -223,7 +209,6 @@ const demoConfig: BaseWidgetConfig = {
                             ],
                           },
                         },
-                        // Website field with error state demonstration
                         {
                           id: 'website-field',
                           type: 'field',
@@ -236,7 +221,6 @@ const demoConfig: BaseWidgetConfig = {
                             },
                           ],
                         },
-                        // Full-width message field
                         {
                           id: 'message-grid-item',
                           type: 'grid-item',
@@ -249,7 +233,6 @@ const demoConfig: BaseWidgetConfig = {
                             },
                           ],
                         },
-                        // Full-width contact preferences
                         {
                           id: 'prefs-grid-item',
                           type: 'grid-item',
@@ -271,7 +254,6 @@ const demoConfig: BaseWidgetConfig = {
                             },
                           ],
                         },
-                        // Full-width newsletter checkbox and buttons
                         {
                           id: 'footer-grid-item',
                           type: 'grid-item',
@@ -287,7 +269,6 @@ const demoConfig: BaseWidgetConfig = {
                                   type: 'checkbox',
                                   props: { name: 'newsletter', label: 'Subscribe to newsletter', defaultChecked: true },
                                 },
-                                // Button row
                                 {
                                   id: 'button-row',
                                   type: 'stack',
@@ -317,53 +298,245 @@ const demoConfig: BaseWidgetConfig = {
             },
           ],
         },
+      ],
+    },
+  },
 
-        // Footer showing unknown widget fallback
+  '/layouts': {
+    id: 'layouts-page',
+    title: 'Layouts',
+    path: '/layouts',
+    description: 'Layout widget demonstrations',
+    layout: {
+      id: 'layouts-root',
+      type: 'container',
+      props: { maxWidth: 'lg', padding: 'lg', margin: 'auto' },
+      children: [
         {
-          id: 'unknown-widget',
-          type: 'future-widget',
-          props: { some: 'config' },
+          id: 'layouts-stack',
+          type: 'stack',
+          props: { direction: 'vertical', gap: 'lg' },
+          children: [
+            {
+              id: 'layouts-header',
+              type: 'text',
+              props: { content: 'Layout Widgets', size: 700, weight: 'bold' },
+            },
+            {
+              id: 'layouts-description',
+              type: 'text',
+              props: {
+                content: 'Stack, Grid, and Container with spacing tokens for responsive structure',
+                size: 400,
+              },
+            },
+            {
+              id: 'stack-demo-section',
+              type: 'container',
+              props: { padding: 'md', background: 'subtle', border: true, borderRadius: 'md' },
+              children: [
+                {
+                  id: 'stack-demo-content',
+                  type: 'stack',
+                  props: { direction: 'vertical', gap: 'md' },
+                  children: [
+                    {
+                      id: 'stack-demo-title',
+                      type: 'text',
+                      props: { content: 'Stack Widget (Vertical)', size: 500, weight: 'semibold' },
+                    },
+                    {
+                      id: 'stack-demo-buttons',
+                      type: 'stack',
+                      props: { direction: 'horizontal', gap: 'sm' },
+                      children: [
+                        {
+                          id: 'stack-btn-1',
+                          type: 'button',
+                          props: { label: 'Action 1', appearance: 'primary' },
+                        },
+                        {
+                          id: 'stack-btn-2',
+                          type: 'button',
+                          props: { label: 'Action 2', appearance: 'secondary' },
+                        },
+                        {
+                          id: 'stack-btn-3',
+                          type: 'button',
+                          props: { label: 'Action 3', appearance: 'secondary' },
+                        },
+                      ],
+                    },
+                  ],
+                },
+              ],
+            },
+            {
+              id: 'grid-demo-section',
+              type: 'container',
+              props: { padding: 'md', background: 'subtle', border: true, borderRadius: 'md' },
+              children: [
+                {
+                  id: 'grid-demo-content',
+                  type: 'stack',
+                  props: { direction: 'vertical', gap: 'md' },
+                  children: [
+                    {
+                      id: 'grid-demo-title',
+                      type: 'text',
+                      props: { content: 'Grid Widget (3 columns)', size: 500, weight: 'semibold' },
+                    },
+                    {
+                      id: 'grid-demo',
+                      type: 'grid',
+                      props: { columns: 3, gap: 'md' },
+                      children: [
+                        {
+                          id: 'grid-item-1',
+                          type: 'container',
+                          props: { padding: 'sm', background: 'neutral', border: true },
+                          children: [
+                            {
+                              id: 'grid-text-1',
+                              type: 'text',
+                              props: { content: 'Grid Cell 1', size: 300 },
+                            },
+                          ],
+                        },
+                        {
+                          id: 'grid-item-2',
+                          type: 'container',
+                          props: { padding: 'sm', background: 'neutral', border: true },
+                          children: [
+                            {
+                              id: 'grid-text-2',
+                              type: 'text',
+                              props: { content: 'Grid Cell 2', size: 300 },
+                            },
+                          ],
+                        },
+                        {
+                          id: 'grid-item-3',
+                          type: 'container',
+                          props: { padding: 'sm', background: 'neutral', border: true },
+                          children: [
+                            {
+                              id: 'grid-text-3',
+                              type: 'text',
+                              props: { content: 'Grid Cell 3', size: 300 },
+                            },
+                          ],
+                        },
+                      ],
+                    },
+                  ],
+                },
+              ],
+            },
+            {
+              id: 'nav-demo-section',
+              type: 'container',
+              props: { padding: 'md', background: 'subtle', border: true, borderRadius: 'md' },
+              children: [
+                {
+                  id: 'nav-demo-content',
+                  type: 'stack',
+                  props: { direction: 'vertical', gap: 'md' },
+                  children: [
+                    {
+                      id: 'nav-demo-title',
+                      type: 'text',
+                      props: { content: 'Navigation Examples', size: 500, weight: 'semibold' },
+                    },
+                    {
+                      id: 'breadcrumb-demo',
+                      type: 'breadcrumb',
+                      props: {
+                        maxDisplayedItems: 4,
+                        items: [
+                          { id: 'root', label: 'Home', href: '#/' },
+                          { id: 'product', label: 'Product', href: '#/product' },
+                          { id: 'feature', label: 'Layouts', href: '#/product/layouts' },
+                          { id: 'details', label: 'Demo' },
+                        ],
+                      },
+                    },
+                    {
+                      id: 'pivot-demo',
+                      type: 'pivot',
+                      props: {
+                        defaultSelectedKey: 'stack',
+                        items: [
+                          { id: 'stack', label: 'Stack' },
+                          { id: 'grid', label: 'Grid' },
+                          { id: 'container', label: 'Container' },
+                        ],
+                      },
+                    },
+                  ],
+                },
+              ],
+            },
+          ],
         },
       ],
     },
-  ],
-}
-
-const ROUTES: Record<string, { title: string; body: string }> = {
-  '/overview': {
-    title: 'Overview',
-    body: 'High-level summary of FluentForms navigation and form capabilities.',
-  },
-  '/forms': {
-    title: 'Forms',
-    body: 'Configure form pages, validate with React Hook Form + Zod, and route submissions.',
-  },
-  '/forms/builder': {
-    title: 'Form Builder',
-    body: 'Compose fields, grid layouts, and actions using JSON configs for AI-friendly authoring.',
-  },
-  '/forms/submissions': {
-    title: 'Submissions',
-    body: 'Review captured data, apply filters, and trigger follow-up workflows.',
-  },
-  '/layouts': {
-    title: 'Layouts',
-    body: 'Use Stack, Grid, and Container widgets with spacing tokens for responsive structure.',
   },
 }
 
-function RouteContent() {
+/**
+ * PageRouter component - switches between pages based on navigation context
+ */
+function PageRouter() {
   const { path } = useNavigation()
-  const current = ROUTES[path] ?? ROUTES['/overview']
+
+  // Find the page matching current path, default to overview
+  const currentPage = PAGES[path] ?? PAGES['/overview']
 
   return (
-    <div style={{ padding: '16px', border: '1px solid #e0e0e0', borderRadius: '8px', background: '#f5f5f5' }}>
-      <Text weight="semibold" size={400} block>
-        {current.title}
-      </Text>
-      <Text size={300} block>
-        {current.body}
-      </Text>
+    <div style={{ minHeight: '100vh' }}>
+      {/* Shared navigation bar - in production this would be part of a shell layout */}
+      <div
+        style={{
+          borderBottom: '1px solid #e0e0e0',
+          marginBottom: '24px',
+          padding: '16px 24px',
+          background: '#fafafa',
+        }}
+      >
+        <div style={{ maxWidth: '1200px', margin: '0 auto' }}>
+          <div style={{ display: 'flex', gap: '16px', alignItems: 'center' }}>
+            <strong style={{ marginRight: '16px' }}>FluentForms</strong>
+            {['Overview', 'Forms', 'Layouts'].map((label, idx) => {
+              const pagePath = `/${label.toLowerCase()}`
+              const isActive = path === pagePath
+              return (
+                <button
+                  key={idx}
+                  onClick={() => {
+                    // Navigation handled by TopNav widget in page layouts
+                    console.log(`Navigate to ${pagePath}`)
+                  }}
+                  style={{
+                    padding: '8px 16px',
+                    border: 'none',
+                    background: isActive ? '#0078d4' : 'transparent',
+                    color: isActive ? 'white' : '#323130',
+                    cursor: 'pointer',
+                    borderRadius: '4px',
+                    fontWeight: isActive ? '600' : '400',
+                  }}
+                >
+                  {label}
+                </button>
+              )
+            })}
+          </div>
+        </div>
+      </div>
+
+      {/* Render the current page */}
+      <PageRenderer page={currentPage} />
     </div>
   )
 }
@@ -371,12 +544,9 @@ function RouteContent() {
 function App() {
   return (
     <NavigationProviderWidget
-      config={{ id: 'nav-provider', type: 'navigation-provider', props: { defaultPath: '/overview' } }}
+      config={{ id: 'app-nav-provider', type: 'navigation-provider', props: { defaultPath: '/overview' } }}
     >
-      <WidgetRenderer config={demoConfig} />
-      <div style={{ marginTop: '16px' }}>
-        <RouteContent />
-      </div>
+      <PageRouter />
     </NavigationProviderWidget>
   )
 }
