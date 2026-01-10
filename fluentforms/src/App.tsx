@@ -1,5 +1,5 @@
 import type { BaseWidgetConfig, PageConfig } from './types'
-import { NavigationProviderWidget } from './widgets'
+import { NavigationProviderWidget, ThemeProviderWidget } from './widgets'
 import { PageRenderer } from './pages'
 import { useNavigation, actionRegistry, useAsyncData } from './lib'
 
@@ -748,11 +748,15 @@ function PageRouter() {
 
 function App() {
   return (
-    <NavigationProviderWidget
-      config={{ id: 'app-nav-provider', type: 'navigation-provider', props: { defaultPath: '/overview' } }}
+    <ThemeProviderWidget
+      config={{ id: 'app-theme-provider', type: 'theme-provider', props: { theme: 'light' } }}
     >
-      <PageRouter />
-    </NavigationProviderWidget>
+      <NavigationProviderWidget
+        config={{ id: 'app-nav-provider', type: 'navigation-provider', props: { defaultPath: '/overview' } }}
+      >
+        <PageRouter />
+      </NavigationProviderWidget>
+    </ThemeProviderWidget>
   )
 }
 
