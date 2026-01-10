@@ -11,3 +11,8 @@ export type {
 export type {
   PageConfig,
 } from './page'
+
+export type {
+  ActionContext,
+  ActionHandler,
+} from './action'
