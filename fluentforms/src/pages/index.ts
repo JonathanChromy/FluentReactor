@@ -1,2 +1,2 @@
 // Page components - barrel export
-export {}
+export { PageRenderer } from './PageRenderer'
