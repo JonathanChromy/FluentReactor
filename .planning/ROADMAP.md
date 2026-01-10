@@ -77,7 +77,7 @@ Key deliverables:
 **Plans**: 2 plans
 
 Plans:
-- [ ] 04-01: Field widget wrapper (labels, hints, errors) + dependencies
+- [x] 04-01: Field widget wrapper (labels, hints, errors) + dependencies
 - [ ] 04-02: Form context provider and state management integration
 
 Key deliverables:
@@ -146,7 +146,7 @@ Key deliverables:
 | 1. Foundation | 2/2 | Complete | 2026-01-09 |
 | 2. Core Widgets | 2/2 | Complete | 2026-01-09 |
 | 3. Layout System | 2/2 | Complete | 2026-01-09 |
-| 4. Form Fields | 0/2 | Planned | - |
+| 4. Form Fields | 1/2 | In progress | - |
 | 5. Navigation | 0/TBD | Not started | - |
 | 6. Page Renderer | 0/TBD | Not started | - |
 | 7. API Integration | 0/TBD | Not started | - |
