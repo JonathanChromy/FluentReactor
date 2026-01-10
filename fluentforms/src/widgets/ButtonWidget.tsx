@@ -13,6 +13,7 @@ export interface ButtonWidgetConfig extends BaseWidgetConfig {
     size?: 'small' | 'medium' | 'large'
     icon?: string  // For future icon support
     disabled?: boolean
+    type?: 'button' | 'submit' | 'reset'
     onClick?: string  // Action identifier for future event system
   }
 }
@@ -21,7 +22,7 @@ export interface ButtonWidgetConfig extends BaseWidgetConfig {
  * ButtonWidget - Displays a button using Fluent UI Button component
  */
 export function ButtonWidget({ config }: WidgetProps<ButtonWidgetConfig>) {
-  const { label, appearance, size, disabled } = config.props
+  const { label, appearance, size, disabled, type } = config.props
 
   const handleClick = () => {
     // Future: dispatch action based on config.props.onClick
@@ -33,6 +34,7 @@ export function ButtonWidget({ config }: WidgetProps<ButtonWidgetConfig>) {
       appearance={appearance}
       size={size}
       disabled={disabled}
+      type={type}
       onClick={handleClick}
     >
       {label}
