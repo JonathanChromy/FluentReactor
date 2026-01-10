@@ -12,9 +12,11 @@ import './widgets/StackWidget'
 import './widgets/ContainerWidget'
 import './widgets/GridWidget'
 import './widgets/GridItemWidget'
+import './widgets/FieldWidget'
 
 /**
  * Demo configuration showing JSON-driven widget rendering with Grid layouts
+ * and Field wrapper for form field structure
  */
 const demoConfig: BaseWidgetConfig = {
   id: 'root',
@@ -40,7 +42,7 @@ const demoConfig: BaseWidgetConfig = {
             {
               id: 'description',
               type: 'text',
-              props: { content: 'JSON-configured React forms with Grid layout system', size: 400 },
+              props: { content: 'JSON-configured React forms with Field wrappers for validation', size: 400 },
             },
           ],
         },
@@ -77,16 +79,23 @@ const demoConfig: BaseWidgetConfig = {
                       type: 'input',
                       props: { name: 'lastName', label: 'Last Name', placeholder: 'Doe', required: true },
                     },
-                    // Full-width email field spanning both columns
+                    // Full-width email field with Field wrapper showing hint
                     {
                       id: 'email-grid-item',
                       type: 'grid-item',
                       props: { column: 'span 2' },
                       children: [
                         {
-                          id: 'email-input',
-                          type: 'input',
-                          props: { name: 'email', label: 'Email Address', type: 'email', placeholder: 'john.doe@example.com' },
+                          id: 'email-field',
+                          type: 'field',
+                          props: { label: 'Email Address', hint: "We'll never share your email", required: true },
+                          children: [
+                            {
+                              id: 'email-input',
+                              type: 'input',
+                              props: { name: 'email', type: 'email', placeholder: 'john.doe@example.com' },
+                            },
+                          ],
                         },
                       ],
                     },
@@ -106,11 +115,18 @@ const demoConfig: BaseWidgetConfig = {
                         ],
                       },
                     },
-                    // Phone input
+                    // Website field with error state demonstration
                     {
-                      id: 'phone-input',
-                      type: 'input',
-                      props: { name: 'phone', label: 'Phone Number', placeholder: '+1 (555) 123-4567' },
+                      id: 'website-field',
+                      type: 'field',
+                      props: { label: 'Website', error: 'Please enter a valid URL' },
+                      children: [
+                        {
+                          id: 'website-input',
+                          type: 'input',
+                          props: { name: 'website', type: 'url', placeholder: 'https://example.com' },
+                        },
+                      ],
                     },
                     // Full-width message field
                     {
