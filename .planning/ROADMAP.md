@@ -93,7 +93,7 @@ Key deliverables:
 **Plans**: 2 plans
 
 Plans:
-- [ ] 05-01: Navigation widgets (TopNav, Breadcrumb, Pivot)
+- [x] 05-01: Navigation widgets (TopNav, Breadcrumb, Pivot)
 - [ ] 05-02: Navigation context + SideNav + route demo
 
 Key deliverables:
@@ -164,7 +164,7 @@ Key deliverables:
 | 2. Core Widgets | 2/2 | Complete | 2026-01-09 |
 | 3. Layout System | 2/2 | Complete | 2026-01-09 |
 | 4. Form Fields | 2/2 | Complete | 2026-01-09 |
-| 5. Navigation | 0/2 | Planned | - |
+| 5. Navigation | 1/2 | In progress | - |
 | 6. Page Renderer | 0/TBD | Not started | - |
 | 7. API Integration | 0/TBD | Not started | - |
 | 8. Theming | 0/TBD | Not started | - |

@@ -11,10 +11,10 @@ See: .planning/PROJECT.md (updated 2026-01-09)
 
 Phase: 5 of 8 (Navigation)
 Plan: 1 of 2 in current phase
-Status: Planned, ready to execute
-Last activity: 2026-01-09 — Created 05-01-PLAN.md and 05-02-PLAN.md
+Status: In progress — 05-01 complete, 05-02 ready
+Last activity: 2026-01-10 — Completed 05-01-PLAN.md (navigation widgets)
 
-Progress: ████████░░ 50%
+Progress: ██████░░░░ 56%
 
 ## Performance Metrics
 
@@ -49,6 +49,8 @@ Recent decisions affecting current work:
 - Spacing tokens: none=0, xs=4px, sm=8px, md=16px, lg=24px, xl=32px
 - Grid columns: number for repeat(N, 1fr), string for custom template
 - **React Hook Form + Zod for form state/validation** (TypeScript-first, performant)
+ - Map requested 'neutral' navigation appearance to Fluent TabList 'subtle'
+ - Navigation widgets log selected ids/actions for future routing hooks
 
 ### Deferred Issues
 
@@ -60,6 +62,6 @@ None yet.
 
 ## Session Continuity
 
-Last session: 2026-01-09
-Stopped at: Phase 5 planned, ready to execute 05-01-PLAN.md
-Resume file: .planning/phases/05-navigation/05-01-PLAN.md
+Last session: 2026-01-10
+Stopped at: Completed 05-01-PLAN.md; next is 05-02-PLAN.md
+Resume file: .planning/phases/05-navigation/05-02-PLAN.md
