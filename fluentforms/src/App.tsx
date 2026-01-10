@@ -1,7 +1,7 @@
 import type { BaseWidgetConfig, PageConfig } from './types'
 import { NavigationProviderWidget } from './widgets'
 import { PageRenderer } from './pages'
-import { useNavigation } from './lib/navigation'
+import { useNavigation, actionRegistry, useAsyncData } from './lib'
 
 // Import widgets to trigger registration
 import './widgets/TextWidget'
@@ -20,6 +20,78 @@ import './widgets/TopNavWidget'
 import './widgets/BreadcrumbWidget'
 import './widgets/PivotWidget'
 import './widgets/SideNavWidget'
+
+// Register custom action for data fetching demo
+actionRegistry.register('fetch-user', async ({ data }) => {
+  console.log('Fetch user action triggered with data:', data)
+  // Simulated API call - in production this would call a real API
+  await new Promise((resolve) => setTimeout(resolve, 1000))
+  console.log('User data "fetched" (simulated)')
+})
+
+/**
+ * Component demonstrating useAsyncData hook
+ */
+function DataDemoComponent() {
+  const fetchUser = async () => {
+    // Simulate API call with 1 second delay
+    await new Promise((resolve) => setTimeout(resolve, 1000))
+    return {
+      id: Math.floor(Math.random() * 1000),
+      name: 'John Doe',
+      email: 'john.doe@example.com',
+      role: 'Developer',
+    }
+  }
+
+  const { data, loading, error, refetch } = useAsyncData(fetchUser, [])
+
+  if (loading) {
+    return (
+      <div style={{ padding: '16px', textAlign: 'center' }}>
+        <div>Loading user data...</div>
+      </div>
+    )
+  }
+
+  if (error) {
+    return (
+      <div style={{ padding: '16px', color: '#d13438' }}>
+        <div>Error: {error.message}</div>
+        <button onClick={refetch} style={{ marginTop: '8px' }}>
+          Retry
+        </button>
+      </div>
+    )
+  }
+
+  return (
+    <div style={{ padding: '16px' }}>
+      <div style={{ marginBottom: '12px' }}>
+        <strong>User Data:</strong>
+      </div>
+      <div style={{ display: 'flex', flexDirection: 'column', gap: '8px', marginBottom: '16px' }}>
+        <div><strong>ID:</strong> {data?.id}</div>
+        <div><strong>Name:</strong> {data?.name}</div>
+        <div><strong>Email:</strong> {data?.email}</div>
+        <div><strong>Role:</strong> {data?.role}</div>
+      </div>
+      <button
+        onClick={refetch}
+        style={{
+          padding: '8px 16px',
+          background: '#0078d4',
+          color: 'white',
+          border: 'none',
+          borderRadius: '4px',
+          cursor: 'pointer',
+        }}
+      >
+        Refetch Data
+      </button>
+    </div>
+  )
+}
 
 /**
  * Page definitions - each page is a complete widget tree
@@ -59,6 +131,123 @@ const PAGES: Record<string, PageConfig> = {
                   },
                 },
               ],
+
+              '/data-demo': {
+                id: 'data-demo-page',
+                title: 'Data Demo',
+                path: '/data-demo',
+                description: 'Async data loading demonstration',
+                layout: {
+                  id: 'data-demo-root',
+                  type: 'container',
+                  props: { maxWidth: 'lg', padding: 'lg', margin: 'auto' },
+                  children: [
+                    {
+                      id: 'data-demo-stack',
+                      type: 'stack',
+                      props: { direction: 'vertical', gap: 'lg' },
+                      children: [
+                        {
+                          id: 'data-demo-header',
+                          type: 'text',
+                          props: { content: 'Async Data Loading', size: 700, weight: 'bold' },
+                        },
+                        {
+                          id: 'data-demo-description',
+                          type: 'text',
+                          props: {
+                            content: 'Demonstrates useAsyncData hook with loading, error, and success states',
+                            size: 400,
+                          },
+                        },
+                        {
+                          id: 'data-demo-card',
+                          type: 'container',
+                          props: { padding: 'md', background: 'subtle', border: true, borderRadius: 'md' },
+                          children: [
+                            {
+                              id: 'data-demo-content',
+                              type: 'stack',
+                              props: { direction: 'vertical', gap: 'md' },
+                              children: [
+                                {
+                                  id: 'data-demo-title',
+                                  type: 'text',
+                                  props: { content: 'User Data with Refetch', size: 500, weight: 'semibold' },
+                                },
+                                {
+                                  id: 'data-demo-info',
+                                  type: 'text',
+                                  props: {
+                                    content: 'This demonstrates async data loading with a simulated 1-second API call.',
+                                    size: 300,
+                                  },
+                                },
+                              ],
+                            },
+                          ],
+                        },
+                        {
+                          id: 'button-demo-card',
+                          type: 'container',
+                          props: { padding: 'md', background: 'subtle', border: true, borderRadius: 'md' },
+                          children: [
+                            {
+                              id: 'button-demo-content',
+                              type: 'stack',
+                              props: { direction: 'vertical', gap: 'md' },
+                              children: [
+                                {
+                                  id: 'button-demo-title',
+                                  type: 'text',
+                                  props: { content: 'Action Buttons', size: 500, weight: 'semibold' },
+                                },
+                                {
+                                  id: 'button-stack',
+                                  type: 'stack',
+                                  props: { direction: 'horizontal', gap: 'sm' },
+                                  children: [
+                                    {
+                                      id: 'fetch-button',
+                                      type: 'button',
+                                      props: {
+                                        label: 'Trigger Fetch Action',
+                                        appearance: 'primary',
+                                        action: 'fetch-user',
+                                        actionData: { userId: 123 },
+                                      },
+                                    },
+                                    {
+                                      id: 'log-button',
+                                      type: 'button',
+                                      props: {
+                                        label: 'Console Log',
+                                        appearance: 'secondary',
+                                        action: 'console.log',
+                                        actionData: 'Hello from action!',
+                                      },
+                                    },
+                                    {
+                                      id: 'alert-button',
+                                      type: 'button',
+                                      props: {
+                                        label: 'Alert',
+                                        appearance: 'outline',
+                                        action: 'alert',
+                                        actionData: 'Action executed successfully!',
+                                      },
+                                    },
+                                  ],
+                                },
+                              ],
+                            },
+                          ],
+                        },
+                      ],
+                    },
+                  ],
+                },
+              },
             },
             {
               id: 'overview-card',
@@ -507,8 +696,8 @@ function PageRouter() {
         <div style={{ maxWidth: '1200px', margin: '0 auto' }}>
           <div style={{ display: 'flex', gap: '16px', alignItems: 'center' }}>
             <strong style={{ marginRight: '16px' }}>FluentForms</strong>
-            {['Overview', 'Forms', 'Layouts'].map((label, idx) => {
-              const pagePath = `/${label.toLowerCase()}`
+            {['Overview', 'Forms', 'Layouts', 'Data Demo'].map((label, idx) => {
+              const pagePath = `/${label.toLowerCase().replace(/\s+/g, '-')}`
               const isActive = path === pagePath
               return (
                 <button
@@ -537,6 +726,22 @@ function PageRouter() {
 
       {/* Render the current page */}
       <PageRenderer page={currentPage} />
+
+          {/* Show data demo component on data-demo page */}
+          {path === '/data-demo' && (
+            <div style={{ maxWidth: '1200px', margin: '0 auto', padding: '0 24px 24px' }}>
+              <div
+                style={{
+                  padding: '16px',
+                  background: '#fafafa',
+                  border: '1px solid #e0e0e0',
+                  borderRadius: '8px',
+                }}
+              >
+                <DataDemoComponent />
+              </div>
+            </div>
+          )}
     </div>
   )
 }
