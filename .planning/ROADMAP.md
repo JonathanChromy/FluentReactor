@@ -13,7 +13,7 @@ None (greenfield React/TypeScript project)
 - [x] **Phase 1: Foundation** - Project scaffold, Fluent 2 setup, widget architecture
 - [x] **Phase 2: Core Widgets** - Base widget library wrapping Fluent 2 components
 - [x] **Phase 3: Layout System** - Grid, containers, and responsive layout configuration
-- [ ] **Phase 4: Form Fields** - Form field widgets with validation and state management
+- [x] **Phase 4: Form Fields** - Form field widgets with validation and state management
 - [ ] **Phase 5: Navigation** - Top nav, side nav, breadcrumbs, routing configuration
 - [ ] **Phase 6: Page Renderer** - JSON-driven page/view rendering engine
 - [ ] **Phase 7: API Integration** - GraphQL data fetching, internal/external API patterns
@@ -90,6 +90,23 @@ Key deliverables:
 **Goal**: Configurable navigation components
 **Depends on**: Phase 2
 **Research**: Unlikely (Fluent 2 nav components exist)
+**Plans**: 2 plans
+
+Plans:
+- [ ] 05-01: Navigation widgets (TopNav, Breadcrumb, Pivot)
+- [ ] 05-02: Navigation context + SideNav + route demo
+
+Key deliverables:
+- Top navigation bar configuration
+- Side navigation/menu configuration
+- Breadcrumb configuration
+- Pivot/tab configuration for multi-section forms
+- Routing integration (initial client-side)
+
+### Phase 5: Navigation
+**Goal**: Configurable navigation components
+**Depends on**: Phase 2
+**Research**: Unlikely (Fluent 2 nav components exist)
 **Plans**: TBD
 
 Key deliverables:
@@ -147,7 +164,7 @@ Key deliverables:
 | 2. Core Widgets | 2/2 | Complete | 2026-01-09 |
 | 3. Layout System | 2/2 | Complete | 2026-01-09 |
 | 4. Form Fields | 2/2 | Complete | 2026-01-09 |
-| 5. Navigation | 0/TBD | Not started | - |
+| 5. Navigation | 0/2 | Planned | - |
 | 6. Page Renderer | 0/TBD | Not started | - |
 | 7. API Integration | 0/TBD | Not started | - |
 | 8. Theming | 0/TBD | Not started | - |
