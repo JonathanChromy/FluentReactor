@@ -1,6 +1,6 @@
 import { Button } from '@fluentui/react-components'
 import type { BaseWidgetConfig, WidgetProps } from '../types'
-import { widgetRegistry, actionRegistry, useNavigation } from '../lib'
+import { widgetRegistry, actionRegistry, useNavigation, useTheme } from '../lib'
 
 /**
  * Configuration for ButtonWidget
@@ -26,14 +26,17 @@ export interface ButtonWidgetConfig extends BaseWidgetConfig {
 export function ButtonWidget({ config }: WidgetProps<ButtonWidgetConfig>) {
   const { label, appearance, size, disabled, type, onClick, action, actionData } = config.props
   const { navigate } = useNavigation()
+  const { setTheme, toggleTheme } = useTheme()
 
   const handleClick = () => {
     const actionName = action || onClick
     
     if (actionName) {
-      actionRegistry.execute(actionName, { 
-        data: actionData, 
-        navigate 
+      actionRegistry.execute(actionName, {
+        data: actionData,
+        navigate,
+        setTheme,
+        toggleTheme,
       })
     } else {
       console.log(`Button "${config.id}" clicked`)

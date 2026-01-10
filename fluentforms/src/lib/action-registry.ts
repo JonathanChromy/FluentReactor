@@ -102,3 +102,22 @@ actionRegistry.register('alert', ({ data }) => {
     alert(JSON.stringify(data))
   }
 })
+
+// Theming actions
+actionRegistry.register('set-theme', ({ data, setTheme }) => {
+  if (typeof data === 'string' && setTheme) {
+    setTheme(data)
+  } else if (!setTheme) {
+    console.warn('set-theme action requires ThemeProvider context (setTheme missing)')
+  } else {
+    console.warn('set-theme action requires a theme name string as data')
+  }
+})
+
+actionRegistry.register('toggle-theme', ({ toggleTheme }) => {
+  if (toggleTheme) {
+    toggleTheme()
+  } else {
+    console.warn('toggle-theme action requires ThemeProvider context (toggleTheme missing)')
+  }
+})

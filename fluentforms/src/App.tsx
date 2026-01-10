@@ -1,7 +1,7 @@
 import type { BaseWidgetConfig, PageConfig } from './types'
 import { NavigationProviderWidget, ThemeProviderWidget } from './widgets'
 import { PageRenderer } from './pages'
-import { useNavigation, actionRegistry, useAsyncData } from './lib'
+import { useNavigation, actionRegistry, useAsyncData, useTheme } from './lib'
 
 // Import widgets to trigger registration
 import './widgets/TextWidget'
@@ -89,6 +89,21 @@ function DataDemoComponent() {
       >
         Refetch Data
       </button>
+    </div>
+  )
+}
+
+/**
+ * Component demonstrating current theme state
+ */
+function ThemingDemoComponent() {
+  const { currentTheme } = useTheme()
+  return (
+    <div style={{ padding: '16px' }}>
+      <div style={{ marginBottom: '8px' }}><strong>Current Theme:</strong> {currentTheme}</div>
+      <div style={{ fontSize: '12px', color: '#616161' }}>
+        Use the buttons below to switch between light and dark themes.
+      </div>
     </div>
   )
 }
@@ -671,6 +686,83 @@ const PAGES: Record<string, PageConfig> = {
       ],
     },
   },
+
+  '/theming': {
+    id: 'theming-page',
+    title: 'Theming',
+    path: '/theming',
+    description: 'Theme switching demonstration',
+    layout: {
+      id: 'theming-root',
+      type: 'container',
+      props: { maxWidth: 'lg', padding: 'lg', margin: 'auto' },
+      children: [
+        {
+          id: 'theming-stack',
+          type: 'stack',
+          props: { direction: 'vertical', gap: 'lg' },
+          children: [
+            {
+              id: 'theming-header',
+              type: 'text',
+              props: { content: 'Theming Demo', size: 700, weight: 'bold' },
+            },
+            {
+              id: 'theming-description',
+              type: 'text',
+              props: {
+                content: 'Switch between light and dark Fluent UI themes using actions',
+                size: 400,
+              },
+            },
+            {
+              id: 'theming-card',
+              type: 'container',
+              props: { padding: 'md', background: 'subtle', border: true, borderRadius: 'md' },
+              children: [
+                {
+                  id: 'theming-actions',
+                  type: 'stack',
+                  props: { direction: 'horizontal', gap: 'sm' },
+                  children: [
+                    {
+                      id: 'set-light-btn',
+                      type: 'button',
+                      props: {
+                        label: 'Set Light',
+                        appearance: 'secondary',
+                        action: 'set-theme',
+                        actionData: 'light',
+                      },
+                    },
+                    {
+                      id: 'set-dark-btn',
+                      type: 'button',
+                      props: {
+                        label: 'Set Dark',
+                        appearance: 'secondary',
+                        action: 'set-theme',
+                        actionData: 'dark',
+                      },
+                    },
+                    {
+                      id: 'toggle-theme-btn',
+                      type: 'button',
+                      props: {
+                        label: 'Toggle Theme',
+                        appearance: 'primary',
+                        action: 'toggle-theme',
+                      },
+                    },
+                  ],
+                },
+              ],
+            },
+          ],
+        },
+      ],
+    },
+  },
 }
 
 /**
@@ -696,7 +788,7 @@ function PageRouter() {
         <div style={{ maxWidth: '1200px', margin: '0 auto' }}>
           <div style={{ display: 'flex', gap: '16px', alignItems: 'center' }}>
             <strong style={{ marginRight: '16px' }}>FluentForms</strong>
-            {['Overview', 'Forms', 'Layouts', 'Data Demo'].map((label, idx) => {
+            {['Overview', 'Forms', 'Layouts', 'Data Demo', 'Theming'].map((label, idx) => {
               const pagePath = `/${label.toLowerCase().replace(/\s+/g, '-')}`
               const isActive = path === pagePath
               return (
@@ -739,6 +831,21 @@ function PageRouter() {
                 }}
               >
                 <DataDemoComponent />
+              </div>
+            </div>
+          )}
+          {/* Show theming demo component on theming page */}
+          {path === '/theming' && (
+            <div style={{ maxWidth: '1200px', margin: '0 auto', padding: '0 24px 24px' }}>
+              <div
+                style={{
+                  padding: '16px',
+                  background: '#fafafa',
+                  border: '1px solid #e0e0e0',
+                  borderRadius: '8px',
+                }}
+              >
+                <ThemingDemoComponent />
               </div>
             </div>
           )}

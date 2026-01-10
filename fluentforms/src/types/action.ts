@@ -8,6 +8,10 @@ export interface ActionContext {
   navigate?: (path: string) => void
   /** Form data for form submit actions */
   formData?: unknown
+  /** Theme setter provided by ThemeProviderWidget */
+  setTheme?: (name: string) => void
+  /** Theme toggle provided by ThemeProviderWidget */
+  toggleTheme?: () => void
 }
 
 /**
