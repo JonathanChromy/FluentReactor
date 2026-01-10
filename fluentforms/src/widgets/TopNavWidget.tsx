@@ -1,6 +1,7 @@
 import { Tab, TabList, type TabListProps } from '@fluentui/react-components'
 import type { BaseWidgetConfig, WidgetProps } from '../types'
 import { widgetRegistry } from '../lib'
+import { useNavigation } from '../lib/navigation'
 
 /**
  * Configuration for TopNavWidget
@@ -28,15 +29,20 @@ export function TopNavWidget({ config }: WidgetProps<TopNavWidgetConfig>) {
     appearance,
   } = config.props ?? {}
 
+  const navigation = useNavigation()
+
   const resolvedAppearance: TabListProps['appearance'] = appearance === 'neutral' ? 'subtle' : appearance
 
   const handleTabSelect: TabListProps['onTabSelect'] = (_event, data) => {
-    console.log(`TopNav "${config.id}" selected: ${String(data.value)}${onSelectAction ? ` (action: ${onSelectAction})` : ''}`)
+    const nextValue = String(data.value)
+    navigation.setPath(nextValue)
+    console.log(`TopNav "${config.id}" selected: ${nextValue}${onSelectAction ? ` (action: ${onSelectAction})` : ''}`)
   }
 
   const selectionProps: Partial<TabListProps> = {}
-  if (selectedKey !== undefined) {
-    selectionProps.selectedValue = selectedKey
+  const navSelected = navigation.path || selectedKey
+  if (navSelected !== undefined) {
+    selectionProps.selectedValue = navSelected
   } else if (defaultSelectedKey !== undefined) {
     selectionProps.defaultSelectedValue = defaultSelectedKey
   }

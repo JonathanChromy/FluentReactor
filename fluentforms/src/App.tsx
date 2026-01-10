@@ -1,5 +1,7 @@
+import { Text } from '@fluentui/react-components'
 import type { BaseWidgetConfig } from './types'
-import { WidgetRenderer } from './widgets'
+import { WidgetRenderer, NavigationProviderWidget } from './widgets'
+import { useNavigation } from './lib/navigation'
 
 // Import widgets to trigger registration
 import './widgets/TextWidget'
@@ -17,6 +19,7 @@ import './widgets/FieldWidget'
 import './widgets/TopNavWidget'
 import './widgets/BreadcrumbWidget'
 import './widgets/PivotWidget'
+import './widgets/SideNavWidget'
 
 /**
  * Demo configuration showing JSON-driven widget rendering with Grid layouts
@@ -25,7 +28,7 @@ import './widgets/PivotWidget'
 const demoConfig: BaseWidgetConfig = {
   id: 'root',
   type: 'container',
-  props: { maxWidth: 'md', padding: 'lg', margin: 'auto' },
+  props: { maxWidth: 'lg', padding: 'lg', margin: 'auto' },
   children: [
     {
       id: 'main-stack',
@@ -46,7 +49,7 @@ const demoConfig: BaseWidgetConfig = {
             {
               id: 'description',
               type: 'text',
-              props: { content: 'JSON-configured React forms with Field wrappers for validation', size: 400 },
+              props: { content: 'JSON-configured React forms with navigation and validation', size: 400 },
             },
           ],
         },
@@ -66,7 +69,7 @@ const demoConfig: BaseWidgetConfig = {
               id: 'navigation-description',
               type: 'text',
               props: {
-                content: 'Examples of top navigation, breadcrumb trail, and pivot tabs',
+                content: 'Top nav, breadcrumb, pivot, and side nav wired to navigation context',
                 size: 300,
               },
             },
@@ -79,13 +82,12 @@ const demoConfig: BaseWidgetConfig = {
                   id: 'top-nav-demo',
                   type: 'top-nav',
                   props: {
-                    defaultSelectedKey: 'home',
+                    defaultSelectedKey: '/overview',
                     appearance: 'neutral',
                     items: [
-                      { id: 'home', label: 'Home' },
-                      { id: 'products', label: 'Products' },
-                      { id: 'pricing', label: 'Pricing' },
-                      { id: 'about', label: 'About' },
+                      { id: '/overview', label: 'Overview' },
+                      { id: '/forms', label: 'Forms' },
+                      { id: '/layouts', label: 'Layouts' },
                     ],
                   },
                 },
@@ -96,9 +98,9 @@ const demoConfig: BaseWidgetConfig = {
                     maxDisplayedItems: 4,
                     items: [
                       { id: 'root', label: 'Home', href: '#/' },
-                      { id: 'library', label: 'Library', href: '#/library' },
-                      { id: 'category', label: 'Category', href: '#/library/category' },
-                      { id: 'item', label: 'Item Details' },
+                      { id: 'product', label: 'Product', href: '#/product' },
+                      { id: 'feature', label: 'Navigation', href: '#/product/navigation' },
+                      { id: 'details', label: 'Demo' },
                     ],
                   },
                 },
@@ -111,6 +113,25 @@ const demoConfig: BaseWidgetConfig = {
                       { id: 'overview', label: 'Overview' },
                       { id: 'details', label: 'Details' },
                       { id: 'activity', label: 'Activity' },
+                    ],
+                  },
+                },
+                {
+                  id: 'side-nav-demo',
+                  type: 'side-nav',
+                  props: {
+                    items: [
+                      { id: 'overview', label: 'Overview', path: '/overview' },
+                      {
+                        id: 'forms',
+                        label: 'Forms',
+                        path: '/forms',
+                        children: [
+                          { id: 'builder', label: 'Form Builder', path: '/forms/builder' },
+                          { id: 'submissions', label: 'Submissions', path: '/forms/submissions' },
+                        ],
+                      },
+                      { id: 'layouts', label: 'Layouts', path: '/layouts' },
                     ],
                   },
                 },
@@ -308,8 +329,56 @@ const demoConfig: BaseWidgetConfig = {
   ],
 }
 
+const ROUTES: Record<string, { title: string; body: string }> = {
+  '/overview': {
+    title: 'Overview',
+    body: 'High-level summary of FluentForms navigation and form capabilities.',
+  },
+  '/forms': {
+    title: 'Forms',
+    body: 'Configure form pages, validate with React Hook Form + Zod, and route submissions.',
+  },
+  '/forms/builder': {
+    title: 'Form Builder',
+    body: 'Compose fields, grid layouts, and actions using JSON configs for AI-friendly authoring.',
+  },
+  '/forms/submissions': {
+    title: 'Submissions',
+    body: 'Review captured data, apply filters, and trigger follow-up workflows.',
+  },
+  '/layouts': {
+    title: 'Layouts',
+    body: 'Use Stack, Grid, and Container widgets with spacing tokens for responsive structure.',
+  },
+}
+
+function RouteContent() {
+  const { path } = useNavigation()
+  const current = ROUTES[path] ?? ROUTES['/overview']
+
+  return (
+    <div style={{ padding: '16px', border: '1px solid #e0e0e0', borderRadius: '8px', background: '#f5f5f5' }}>
+      <Text weight="semibold" size={400} block>
+        {current.title}
+      </Text>
+      <Text size={300} block>
+        {current.body}
+      </Text>
+    </div>
+  )
+}
+
 function App() {
-  return <WidgetRenderer config={demoConfig} />
+  return (
+    <NavigationProviderWidget
+      config={{ id: 'nav-provider', type: 'navigation-provider', props: { defaultPath: '/overview' } }}
+    >
+      <WidgetRenderer config={demoConfig} />
+      <div style={{ marginTop: '16px' }}>
+        <RouteContent />
+      </div>
+    </NavigationProviderWidget>
+  )
 }
 
 export default App
