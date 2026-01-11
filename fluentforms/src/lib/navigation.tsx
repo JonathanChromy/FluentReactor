@@ -3,6 +3,7 @@ import { createContext, useContext, useEffect, useMemo, useState, type ReactNode
 interface NavigationContextValue {
   path: string
   setPath: (next: string) => void
+  navigate: (next: string) => void
 }
 
 const NavigationContext = createContext<NavigationContextValue | undefined>(undefined)
@@ -22,6 +23,9 @@ export function useNavigation(): NavigationContextValue {
     setPath: (next: string) => {
       console.warn('NavigationProvider not found; ignoring setPath to', next)
     },
+    navigate: (next: string) => {
+      console.warn('NavigationProvider not found; ignoring navigate to', next)
+    },
   }
 }
 
@@ -35,7 +39,7 @@ export function NavigationProvider({ defaultPath = '/', children }: { defaultPat
     setPath(defaultPath)
   }, [defaultPath])
 
-  const value = useMemo(() => ({ path, setPath }), [path])
+  const value = useMemo(() => ({ path, setPath, navigate: setPath }), [path])
 
   return <NavigationContext.Provider value={value}>{children}</NavigationContext.Provider>
 }
