@@ -39,7 +39,7 @@ export function NavigationProvider({ defaultPath = '/', children }: { defaultPat
     setPath(defaultPath)
   }, [defaultPath])
 
-  const value = useMemo(() => ({ path, setPath, navigate: setPath }), [path])
+  const value = useMemo(() => ({ path, setPath, navigate: setPath }), [path, setPath])
 
   return <NavigationContext.Provider value={value}>{children}</NavigationContext.Provider>
 }
