@@ -222,7 +222,7 @@ This app demonstrates:
 ## 📊 About This App
 
 **Built with:**
-- FluentForms (JSON-configured React)
+- FluentReactor (JSON-configured React)
 - Fluent UI 2 design system
 - React 19
 - TypeScript

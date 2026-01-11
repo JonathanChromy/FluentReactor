@@ -1,6 +1,6 @@
 # Photography & Forms Sample App
 
-A beautiful, feature-rich sample application built with the FluentForms framework that demonstrates:
+A beautiful, feature-rich sample application built with the FluentReactor framework that demonstrates:
 
 - **Multi-section navigation** with top navigation and side navigation
 - **8 comprehensive photography guides** covering all aspects of photography
@@ -23,7 +23,7 @@ Learn photography basics through 8 comprehensive guides:
 8. **Pro Tips** - Advanced techniques and professional practices
 
 ### 📝 Contact Form
-An interactive form demonstrating FluentForms capabilities:
+An interactive form demonstrating FluentReactor capabilities:
 
 - Text inputs for name, email, and subject
 - Textarea for longer messages
@@ -255,4 +255,4 @@ MIT
 
 ---
 
-**Built with FluentForms - JSON-configured React UI Framework**
+**Built with FluentReactor - JSON-configured React UI Framework**

@@ -1,6 +1,6 @@
-# Building Your First FluentForms App
+# Building Your First FluentReactor App
 
-This guide walks you through creating a new application using the FluentForms framework.
+This guide walks you through creating a new application using the FluentReactor framework.
 
 ## Prerequisites
 
@@ -18,7 +18,7 @@ cd my-app
 npm install
 ```
 
-Install FluentForms dependencies:
+Install FluentReactor dependencies:
 
 ```bash
 npm install @fluentui/react-components @fluentui/react-icons react-hook-form zod
@@ -96,7 +96,7 @@ Create `src/config/home/overview/page.json`:
         "id": "description",
         "type": "text",
         "variant": "body",
-        "text": "Built with FluentForms framework"
+        "text": "Built with FluentReactor framework"
       },
       {
         "id": "action-btn",
@@ -176,7 +176,7 @@ export default App
 
 **Option B: Single File Config App**
 
-See the simplified single-file approach in the previous QUICKSTART version (fluentforms demo uses this).
+See the simplified single-file approach in the previous QUICKSTART version (fluentreactor demo uses this).
 
 **📚 Full Example:** See [sample-app/src/App.tsx](sample-app/src/App.tsx) for a complete hierarchical config implementation with top nav, side nav, and routing.
 
@@ -320,7 +320,7 @@ Instead of copying files, you can link the framework:
 
 1. Build the framework:
    ```bash
-   cd fluentforms
+   cd fluentreactor
    npm run build
    npm link
    ```
@@ -328,19 +328,19 @@ Instead of copying files, you can link the framework:
 2. Link in your app:
    ```bash
    cd my-app
-   npm link fluentforms
+   npm link fluentreactor
    ```
 
 3. Import from package:
    ```typescript
-   import { PageRenderer, useNavigation } from 'fluentforms'
+   import { PageRenderer, useNavigation } from 'fluentreactor'
    ```
 
 ## Tips for Success
 
 1. **Start simple**: Begin with basic layouts before adding complex forms
 2. **Use hierarchical config**: Organize pages in folders matching navigation structure
-3. **Use the demo**: Refer to `fluentforms/src/App.tsx` for single-file examples
+3. **Use the demo**: Refer to `fluentreactor/src/App.tsx` for single-file examples
 4. **Study the sample**: The sample-app shows hierarchical config best practices
 5. **Read widget docs**: Each widget has props documented in its source file
 6. **Test incrementally**: Add one section/page at a time

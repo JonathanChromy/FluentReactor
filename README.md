@@ -1,12 +1,12 @@
-# FluentForms Workspace
+# FluentReactor Workspace
 
-This repository contains the **FluentForms** framework and a sample application demonstrating its usage.
+This repository contains the **FluentReactor** framework and a sample application demonstrating its usage.
 
 ## What's Inside
 
 ```
 .
-├── fluentforms/        # The FluentForms framework (core library)
+├── fluentreactor/        # The FluentReactor framework (core library)
 │   ├── src/
 │   │   ├── lib/        # Core utilities (registries, hooks)
 │   │   ├── types/      # TypeScript definitions
@@ -35,12 +35,12 @@ config
 ### Run the Framework Demo
 
 ```bash
-cd fluentforms
+cd fluentreactor
 npm install
 npm run dev
 ```
 
-Visit `http://localhost:5173` to see the FluentForms demo with various widget examples.
+Visit `http://localhost:5173` to see the FluentReactor demo with various widget examples.
 
 ### Run the Sample Application
 

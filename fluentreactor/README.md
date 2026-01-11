@@ -1,4 +1,4 @@
-# FluentForms
+# FluentReactor
 
 A dynamic, JSON-configured React frontend framework for rapidly building consistent, high-quality UX using Microsoft Fluent 2 design components.
 

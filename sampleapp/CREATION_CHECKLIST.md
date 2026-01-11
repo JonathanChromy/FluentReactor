@@ -217,7 +217,7 @@ Form fields implemented:
 
 **SUMMARY**: Complete sample application with 3 sections, 10 pages, 8 comprehensive 
 photography guides, and an interactive contact form. All built entirely with JSON 
-configuration using the FluentForms framework. Currently running and fully functional.
+configuration using the FluentReactor framework. Currently running and fully functional.
 
 **Created**: January 11, 2026
 **Location**: c:\s\gsd\sampleapp
