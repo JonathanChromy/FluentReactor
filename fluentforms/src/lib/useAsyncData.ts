@@ -81,7 +81,8 @@ export function useAsyncData<T>(
         abortControllerRef.current.abort()
       }
     }
-  }, [fetchData, ...dependencies])
+    // eslint-disable-next-line react-hooks/exhaustive-deps
+  }, dependencies)
 
   return {
     data,

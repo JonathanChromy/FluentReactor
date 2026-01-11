@@ -2,6 +2,7 @@ import type { BaseWidgetConfig, PageConfig } from './types'
 import { NavigationProviderWidget, ThemeProviderWidget } from './widgets'
 import { PageRenderer } from './pages'
 import { useNavigation, actionRegistry, useAsyncData, useTheme } from './lib'
+import { useCallback } from 'react'
 
 // Import widgets to trigger registration
 import './widgets/TextWidget'
@@ -33,7 +34,7 @@ actionRegistry.register('fetch-user', async ({ data }) => {
  * Component demonstrating useAsyncData hook
  */
 function DataDemoComponent() {
-  const fetchUser = async () => {
+  const fetchUser = useCallback(async () => {
     // Simulate API call with 1 second delay
     await new Promise((resolve) => setTimeout(resolve, 1000))
     return {
@@ -42,7 +43,7 @@ function DataDemoComponent() {
       email: 'john.doe@example.com',
       role: 'Developer',
     }
-  }
+  }, [])
 
   const { data, loading, error, refetch } = useAsyncData(fetchUser, [])
 
