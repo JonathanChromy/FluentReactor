@@ -769,7 +769,7 @@ const PAGES: Record<string, PageConfig> = {
  * PageRouter component - switches between pages based on navigation context
  */
 function PageRouter() {
-  const { path } = useNavigation()
+  const { path, navigate } = useNavigation()
 
   // Find the page matching current path, default to overview
   const currentPage = PAGES[path] ?? PAGES['/overview']
@@ -794,10 +794,7 @@ function PageRouter() {
               return (
                 <button
                   key={idx}
-                  onClick={() => {
-                    // Navigation handled by TopNav widget in page layouts
-                    console.log(`Navigate to ${pagePath}`)
-                  }}
+                  onClick={() => navigate(pagePath)}
                   style={{
                     padding: '8px 16px',
                     border: 'none',
