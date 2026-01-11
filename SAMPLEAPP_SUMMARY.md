@@ -1,7 +1,7 @@
 # Sample App Creation Summary
 
 ## Overview
-Successfully created a complete **Photography & Forms Sample Application** at `c:\s\gsd\sampleapp` using the FluentForms framework with a hierarchical JSON configuration approach.
+Successfully created a complete **Photography & Forms Sample Application** at `c:\s\gsd\sampleapp` using the FluentReactor framework with a hierarchical JSON configuration approach.
 
 ## Application Structure
 
@@ -95,7 +95,7 @@ JSON-based widgets:
 
 ```json
 {
-  "framework": "FluentForms (JSON-configured React)",
+  "framework": "FluentReactor (JSON-configured React)",
   "ui": "Fluent UI 2 (@fluentui/react-components)",
   "runtime": "React 19.2",
   "language": "TypeScript 5.9",
@@ -256,7 +256,7 @@ The sample app demonstrates that **complex, professional applications can be bui
 - ✅ Simplifies maintenance
 - ✅ Allows non-developers to modify content
 
-The FluentForms framework successfully proves that JSON-configured UIs can be powerful, flexible, and production-ready.
+The FluentReactor framework successfully proves that JSON-configured UIs can be powerful, flexible, and production-ready.
 
 ---
 

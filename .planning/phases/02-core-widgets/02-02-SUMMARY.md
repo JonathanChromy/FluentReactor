@@ -23,13 +23,13 @@ tech-stack:
 
 key-files:
   created:
-    - fluentforms/src/widgets/InputWidget.tsx
-    - fluentforms/src/widgets/CheckboxWidget.tsx
-    - fluentforms/src/widgets/RadioGroupWidget.tsx
-    - fluentforms/src/widgets/DropdownWidget.tsx
+    - fluentreactor/src/widgets/InputWidget.tsx
+    - fluentreactor/src/widgets/CheckboxWidget.tsx
+    - fluentreactor/src/widgets/RadioGroupWidget.tsx
+    - fluentreactor/src/widgets/DropdownWidget.tsx
   modified:
-    - fluentforms/src/widgets/index.ts
-    - fluentforms/src/App.tsx
+    - fluentreactor/src/widgets/index.ts
+    - fluentreactor/src/App.tsx
 
 key-decisions:
   - "Input types supported: text, password, email, number, tel, url"
@@ -77,12 +77,12 @@ Each task was committed atomically:
 
 ## Files Created/Modified
 
-- `fluentforms/src/widgets/InputWidget.tsx` - Text/number input with label support
-- `fluentforms/src/widgets/CheckboxWidget.tsx` - Checkbox with label
-- `fluentforms/src/widgets/RadioGroupWidget.tsx` - Radio button group with layout options
-- `fluentforms/src/widgets/DropdownWidget.tsx` - Dropdown with single/multiselect
-- `fluentforms/src/widgets/index.ts` - Updated exports for all input widgets
-- `fluentforms/src/App.tsx` - Complete widget catalog demo
+- `fluentreactor/src/widgets/InputWidget.tsx` - Text/number input with label support
+- `fluentreactor/src/widgets/CheckboxWidget.tsx` - Checkbox with label
+- `fluentreactor/src/widgets/RadioGroupWidget.tsx` - Radio button group with layout options
+- `fluentreactor/src/widgets/DropdownWidget.tsx` - Dropdown with single/multiselect
+- `fluentreactor/src/widgets/index.ts` - Updated exports for all input widgets
+- `fluentreactor/src/App.tsx` - Complete widget catalog demo
 
 ## Decisions Made
 
@@ -109,3 +109,4 @@ None.
 ---
 *Phase: 02-core-widgets*
 *Completed: 2026-01-09*
+

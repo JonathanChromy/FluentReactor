@@ -19,16 +19,16 @@
 
 ## Files Created/Modified
 
-- `fluentforms/` — New project root
-- `fluentforms/package.json` — Dependencies including @fluentui/react-components
-- `fluentforms/tsconfig.json` — Strict TypeScript with path aliases
-- `fluentforms/vite.config.ts` — Vite config with alias resolution
-- `fluentforms/src/main.tsx` — Entry point with FluentProvider
-- `fluentforms/src/App.tsx` — Demo app with Fluent components
-- `fluentforms/src/widgets/` — Widget components directory
-- `fluentforms/src/types/` — Type definitions directory
-- `fluentforms/src/lib/` — Utilities directory
-- `fluentforms/src/pages/` — Page components directory
+- `fluentreactor/` — New project root
+- `fluentreactor/package.json` — Dependencies including @fluentui/react-components
+- `fluentreactor/tsconfig.json` — Strict TypeScript with path aliases
+- `fluentreactor/vite.config.ts` — Vite config with alias resolution
+- `fluentreactor/src/main.tsx` — Entry point with FluentProvider
+- `fluentreactor/src/App.tsx` — Demo app with Fluent components
+- `fluentreactor/src/widgets/` — Widget components directory
+- `fluentreactor/src/types/` — Type definitions directory
+- `fluentreactor/src/lib/` — Utilities directory
+- `fluentreactor/src/pages/` — Page components directory
 
 ## Decisions Made
 

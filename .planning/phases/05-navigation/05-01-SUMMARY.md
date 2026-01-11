@@ -24,12 +24,12 @@ tech-stack:
 
 key-files:
   created:
-    - fluentforms/src/widgets/TopNavWidget.tsx
-    - fluentforms/src/widgets/BreadcrumbWidget.tsx
-    - fluentforms/src/widgets/PivotWidget.tsx
+    - fluentreactor/src/widgets/TopNavWidget.tsx
+    - fluentreactor/src/widgets/BreadcrumbWidget.tsx
+    - fluentreactor/src/widgets/PivotWidget.tsx
   modified:
-    - fluentforms/src/widgets/index.ts
-    - fluentforms/src/App.tsx
+    - fluentreactor/src/widgets/index.ts
+    - fluentreactor/src/App.tsx
 
 key-decisions:
   - "Mapped 'neutral' appearance to TabList 'subtle' for compatibility"
@@ -74,11 +74,11 @@ Each task was committed atomically:
 **Plan metadata:** _Pending_ (docs commit to be added after metadata updates)
 
 ## Files Created/Modified
-- `fluentforms/src/widgets/TopNavWidget.tsx` - TabList-based top navigation bar widget
-- `fluentforms/src/widgets/BreadcrumbWidget.tsx` - Breadcrumb trail widget with optional truncation
-- `fluentforms/src/widgets/PivotWidget.tsx` - Tabbed navigation widget with orientation support
-- `fluentforms/src/widgets/index.ts` - Barrel exports updated to include navigation widgets
-- `fluentforms/src/App.tsx` - Demo extended with navigation showcase configs
+- `fluentreactor/src/widgets/TopNavWidget.tsx` - TabList-based top navigation bar widget
+- `fluentreactor/src/widgets/BreadcrumbWidget.tsx` - Breadcrumb trail widget with optional truncation
+- `fluentreactor/src/widgets/PivotWidget.tsx` - Tabbed navigation widget with orientation support
+- `fluentreactor/src/widgets/index.ts` - Barrel exports updated to include navigation widgets
+- `fluentreactor/src/App.tsx` - Demo extended with navigation showcase configs
 
 ## Decisions Made
 - Mapped requested 'neutral' appearance to Fluent TabList 'subtle' to avoid unsupported appearance values

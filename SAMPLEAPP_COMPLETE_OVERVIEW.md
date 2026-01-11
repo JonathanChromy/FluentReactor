@@ -2,7 +2,7 @@
 
 ## 🎉 What Was Created
 
-A **complete, production-ready web application** demonstrating the FluentForms JSON-configured UI framework, located at:
+A **complete, production-ready web application** demonstrating the FluentReactor JSON-configured UI framework, located at:
 
 ```
 c:\s\gsd\sampleapp/
@@ -407,4 +407,4 @@ Visit: **http://localhost:5174**
 
 ---
 
-*Created with FluentForms - JSON-configured React UI Framework*
+*Created with FluentReactor - JSON-configured React UI Framework*

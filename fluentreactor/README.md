@@ -2,9 +2,9 @@
 
 A dynamic, JSON-configured React frontend framework for rapidly building consistent, high-quality UX using Microsoft Fluent 2 design components.
 
-## What Is FluentForms?
+## What Is FluentReactor?
 
-FluentForms enables you to build complete React applications using **JSON configuration** instead of writing JSX components. Define your entire UI—pages, forms, navigation, layouts—in JSON files, and the framework renders them using Microsoft Fluent UI components.
+FluentReactor enables you to build complete React applications using **JSON configuration** instead of writing JSX components. Define your entire UI—pages, forms, navigation, layouts—in JSON files, and the framework renders them using Microsoft Fluent UI components.
 
 ### Key Benefits
 
@@ -39,7 +39,7 @@ Check out the **Task Manager** sample application in `../sample-app/` to see a c
 
 ### Widgets
 
-Widgets are the building blocks of FluentForms. Each widget wraps a Fluent UI component with a JSON-friendly interface.
+Widgets are the building blocks of FluentReactor. Each widget wraps a Fluent UI component with a JSON-friendly interface.
 
 **Categories:**
 - **Content**: Text, Button
@@ -75,7 +75,7 @@ Pages are complete UI screens defined as widget trees in JSON:
 Actions handle user interactions and business logic:
 
 ```typescript
-import { actionRegistry } from 'fluentforms/lib'
+import { actionRegistry } from 'fluentreactor/lib'
 
 actionRegistry.register('my-action', async ({ data, navigate, formData }) => {
   // Your business logic here
@@ -111,7 +111,7 @@ Then reference in JSON:
 Register custom widgets:
 
 ```typescript
-import { widgetRegistry } from 'fluentforms/lib'
+import { widgetRegistry } from 'fluentreactor/lib'
 
 widgetRegistry.register({
   type: 'my-widget',
@@ -129,7 +129,7 @@ widgetRegistry.register({
 Register custom actions:
 
 ```typescript
-import { actionRegistry } from 'fluentforms/lib'
+import { actionRegistry } from 'fluentreactor/lib'
 
 actionRegistry.register('my-action', async (context) => {
   // context contains: data, navigate, formData
@@ -141,7 +141,7 @@ actionRegistry.register('my-action', async (context) => {
 **useNavigation**: Access navigation context
 
 ```typescript
-import { useNavigation } from 'fluentforms/lib'
+import { useNavigation } from 'fluentreactor/lib'
 
 const { path, navigate } = useNavigation()
 navigate('/new-path')
@@ -150,7 +150,7 @@ navigate('/new-path')
 **useTheme**: Access theme context
 
 ```typescript
-import { useTheme } from 'fluentforms/lib'
+import { useTheme } from 'fluentreactor/lib'
 
 const { currentTheme, setTheme, toggleTheme } = useTheme()
 ```
@@ -158,7 +158,7 @@ const { currentTheme, setTheme, toggleTheme } = useTheme()
 **useField**: Form field integration (React Hook Form)
 
 ```typescript
-import { useField } from 'fluentforms/lib'
+import { useField } from 'fluentreactor/lib'
 
 const { field, fieldState } = useField({ name: 'email' })
 ```
@@ -166,7 +166,7 @@ const { field, fieldState } = useField({ name: 'email' })
 **useAsyncData**: Async data loading pattern
 
 ```typescript
-import { useAsyncData } from 'fluentforms/lib'
+import { useAsyncData } from 'fluentreactor/lib'
 
 const { data, loading, error, refetch } = useAsyncData(fetchFunction, dependencies)
 ```
@@ -174,7 +174,7 @@ const { data, loading, error, refetch } = useAsyncData(fetchFunction, dependenci
 ## Project Structure
 
 ```
-fluentforms/
+fluentreactor/
 ├── src/
 │   ├── lib/              # Core framework utilities
 │   │   ├── widget-registry.ts
@@ -344,7 +344,7 @@ See the complete **Task Manager** sample in `../sample-app/` which demonstrates:
 - Theme switching
 - Grid and Stack layouts
 
-## Extending FluentForms
+## Extending FluentReactor
 
 ### Creating Custom Widgets
 
@@ -382,7 +382,7 @@ widgetRegistry.register({
 ### Creating Custom Actions
 
 ```typescript
-import { actionRegistry } from 'fluentforms/lib'
+import { actionRegistry } from 'fluentreactor/lib'
 
 actionRegistry.register('fetch-data', async ({ data, navigate }) => {
   try {

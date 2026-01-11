@@ -314,7 +314,7 @@ This sample app demonstrates:
 ## 🎉 Summary
 
 You now have a **complete, production-ready sample application** that:
-- ✅ Demonstrates FluentForms capabilities
+- ✅ Demonstrates FluentReactor capabilities
 - ✅ Shows JSON-configuration pattern
 - ✅ Includes 10 pages of content
 - ✅ Features interactive form with 8 field types

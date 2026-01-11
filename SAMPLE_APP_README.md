@@ -2,7 +2,7 @@
 
 ## ✨ What You Have
 
-A **complete, professional sample application** showcasing the FluentForms framework:
+A **complete, professional sample application** showcasing the FluentReactor framework:
 
 - **3 main sections**: Home, Photography (8 guides), Contact Form
 - **10 pages**: Comprehensive photography learning resource  
@@ -153,7 +153,7 @@ React 19           (UI Framework)
 TypeScript 5.9     (Type Safety)
 Fluent UI 2        (Design System)
 Vite 7.2           (Build Tool)
-FluentForms        (JSON Configuration)
+FluentReactor      (JSON Configuration)
 ```
 
 ## 📖 Documentation Index
@@ -316,10 +316,10 @@ The sample application is complete and running. Everything you need is in place:
 http://localhost:5174
 ```
 
-Explore the Photography guides, try the Contact Form, and see the FluentForms framework in action!
+Explore the Photography guides, try the Contact Form, and see the FluentReactor framework in action!
 
 ---
 
-*Built with FluentForms - JSON-configured React UI Framework*  
+*Built with FluentReactor - JSON-configured React UI Framework*  
 *Created: January 11, 2026*  
 *Status: ✅ COMPLETE AND RUNNING*

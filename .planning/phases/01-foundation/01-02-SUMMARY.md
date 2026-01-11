@@ -19,12 +19,12 @@
 
 ## Files Created/Modified
 
-- `fluentforms/src/types/widget.ts` — Core type definitions (BaseWidgetConfig, WidgetProps, WidgetComponent, WidgetMetadata)
-- `fluentforms/src/types/index.ts` — Barrel export for types
-- `fluentforms/src/lib/widget-registry.ts` — Singleton registry with register/get/getAll/getByCategory
-- `fluentforms/src/lib/index.ts` — Barrel export for lib
-- `fluentforms/src/widgets/WidgetRenderer.tsx` — JSON config to React component renderer
-- `fluentforms/src/widgets/index.ts` — Barrel export for widgets
+- `fluentreactor/src/types/widget.ts` — Core type definitions (BaseWidgetConfig, WidgetProps, WidgetComponent, WidgetMetadata)
+- `fluentreactor/src/types/index.ts` — Barrel export for types
+- `fluentreactor/src/lib/widget-registry.ts` — Singleton registry with register/get/getAll/getByCategory
+- `fluentreactor/src/lib/index.ts` — Barrel export for lib
+- `fluentreactor/src/widgets/WidgetRenderer.tsx` — JSON config to React component renderer
+- `fluentreactor/src/widgets/index.ts` — Barrel export for widgets
 
 ## Key Patterns Established
 

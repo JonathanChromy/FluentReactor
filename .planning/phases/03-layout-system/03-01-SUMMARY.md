@@ -21,11 +21,11 @@ tech-stack:
 
 key-files:
   created:
-    - fluentforms/src/widgets/StackWidget.tsx
-    - fluentforms/src/widgets/ContainerWidget.tsx
+    - fluentreactor/src/widgets/StackWidget.tsx
+    - fluentreactor/src/widgets/ContainerWidget.tsx
   modified:
-    - fluentforms/src/widgets/index.ts
-    - fluentforms/src/App.tsx
+    - fluentreactor/src/widgets/index.ts
+    - fluentreactor/src/App.tsx
 
 key-decisions:
   - "Spacing tokens: none=0, xs=4px, sm=8px, md=16px, lg=24px, xl=32px"
@@ -73,10 +73,10 @@ Each task was committed atomically:
 
 ## Files Created/Modified
 
-- `fluentforms/src/widgets/StackWidget.tsx` - Flex layout with direction, gap, alignment
-- `fluentforms/src/widgets/ContainerWidget.tsx` - Max-width, padding, background styling
-- `fluentforms/src/widgets/index.ts` - Added layout widget exports
-- `fluentforms/src/App.tsx` - Demo using nested layout structure
+- `fluentreactor/src/widgets/StackWidget.tsx` - Flex layout with direction, gap, alignment
+- `fluentreactor/src/widgets/ContainerWidget.tsx` - Max-width, padding, background styling
+- `fluentreactor/src/widgets/index.ts` - Added layout widget exports
+- `fluentreactor/src/App.tsx` - Demo using nested layout structure
 
 ## Decisions Made
 

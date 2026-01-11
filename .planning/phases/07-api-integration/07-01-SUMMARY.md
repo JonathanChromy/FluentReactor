@@ -45,17 +45,17 @@
 
 ## Files Created
 
-- `fluentforms/src/types/action.ts` — ActionContext and ActionHandler types
-- `fluentforms/src/lib/action-registry.ts` — ActionRegistry with built-in actions
-- `fluentforms/src/lib/useAsyncData.ts` — Async data loading hook
+- `fluentreactor/src/types/action.ts` — ActionContext and ActionHandler types
+- `fluentreactor/src/lib/action-registry.ts` — ActionRegistry with built-in actions
+- `fluentreactor/src/lib/useAsyncData.ts` — Async data loading hook
 
 ## Files Modified
 
-- `fluentforms/src/types/index.ts` — Exported action types
-- `fluentforms/src/lib/index.ts` — Exported actionRegistry and useAsyncData
-- `fluentforms/src/widgets/ButtonWidget.tsx` — Added action execution
-- `fluentforms/src/widgets/FormWidget.tsx` — Added action execution on submit
-- `fluentforms/src/App.tsx` — Added DataDemoComponent and /data-demo page
+- `fluentreactor/src/types/index.ts` — Exported action types
+- `fluentreactor/src/lib/index.ts` — Exported actionRegistry and useAsyncData
+- `fluentreactor/src/widgets/ButtonWidget.tsx` — Added action execution
+- `fluentreactor/src/widgets/FormWidget.tsx` — Added action execution on submit
+- `fluentreactor/src/App.tsx` — Added DataDemoComponent and /data-demo page
 
 ## Decisions Made
 

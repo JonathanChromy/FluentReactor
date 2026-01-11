@@ -11,14 +11,14 @@
 
 ## Files Created/Modified
 
-- fluentforms/src/lib/theme.tsx — Theme provider and hook with safe fallbacks
-- fluentforms/src/lib/index.ts — Barrel export for theming utilities
-- fluentforms/src/widgets/ThemeProviderWidget.tsx — Widget wrapper for theming
-- fluentforms/src/widgets/index.ts — Barrel export for ThemeProviderWidget
-- fluentforms/src/types/action.ts — Extended ActionContext with theming functions
-- fluentforms/src/lib/action-registry.ts — Registered set-theme and toggle-theme
-- fluentforms/src/widgets/ButtonWidget.tsx — Passed theme functions into action context
-- fluentforms/src/App.tsx — Added /theming page, nav item, and ThemingDemoComponent
+- fluentreactor/src/lib/theme.tsx — Theme provider and hook with safe fallbacks
+- fluentreactor/src/lib/index.ts — Barrel export for theming utilities
+- fluentreactor/src/widgets/ThemeProviderWidget.tsx — Widget wrapper for theming
+- fluentreactor/src/widgets/index.ts — Barrel export for ThemeProviderWidget
+- fluentreactor/src/types/action.ts — Extended ActionContext with theming functions
+- fluentreactor/src/lib/action-registry.ts — Registered set-theme and toggle-theme
+- fluentreactor/src/widgets/ButtonWidget.tsx — Passed theme functions into action context
+- fluentreactor/src/App.tsx — Added /theming page, nav item, and ThemingDemoComponent
 
 ## Decisions Made
 

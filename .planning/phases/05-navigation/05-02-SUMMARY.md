@@ -23,14 +23,14 @@ tech-stack:
 
 key-files:
   created:
-    - fluentforms/src/lib/navigation.tsx
-    - fluentforms/src/widgets/NavigationProviderWidget.tsx
-    - fluentforms/src/widgets/SideNavWidget.tsx
+    - fluentreactor/src/lib/navigation.tsx
+    - fluentreactor/src/widgets/NavigationProviderWidget.tsx
+    - fluentreactor/src/widgets/SideNavWidget.tsx
   modified:
-    - fluentforms/src/widgets/TopNavWidget.tsx
-    - fluentforms/src/widgets/index.ts
-    - fluentforms/src/lib/index.ts
-    - fluentforms/src/App.tsx
+    - fluentreactor/src/widgets/TopNavWidget.tsx
+    - fluentreactor/src/widgets/index.ts
+    - fluentreactor/src/lib/index.ts
+    - fluentreactor/src/App.tsx
 
 key-decisions:
   - "Navigation context uses path string with safe fallback when provider missing"
@@ -75,13 +75,13 @@ Each task was committed atomically:
 **Plan metadata:** _Pending_ (docs commit to be added after metadata updates)
 
 ## Files Created/Modified
-- `fluentforms/src/lib/navigation.tsx` - Navigation context provider and hook
-- `fluentforms/src/widgets/NavigationProviderWidget.tsx` - Widget wrapper around navigation provider
-- `fluentforms/src/widgets/SideNavWidget.tsx` - Context-aware side navigation using Fluent Tree
-- `fluentforms/src/widgets/TopNavWidget.tsx` - Selection bound to navigation context with path updates
-- `fluentforms/src/widgets/index.ts` - Barrel exports including navigation widgets
-- `fluentforms/src/lib/index.ts` - Barrel exports for navigation utilities
-- `fluentforms/src/App.tsx` - Demo wrapped with navigation provider and route-aware content block
+- `fluentreactor/src/lib/navigation.tsx` - Navigation context provider and hook
+- `fluentreactor/src/widgets/NavigationProviderWidget.tsx` - Widget wrapper around navigation provider
+- `fluentreactor/src/widgets/SideNavWidget.tsx` - Context-aware side navigation using Fluent Tree
+- `fluentreactor/src/widgets/TopNavWidget.tsx` - Selection bound to navigation context with path updates
+- `fluentreactor/src/widgets/index.ts` - Barrel exports including navigation widgets
+- `fluentreactor/src/lib/index.ts` - Barrel exports for navigation utilities
+- `fluentreactor/src/App.tsx` - Demo wrapped with navigation provider and route-aware content block
 
 ## Decisions Made
 - Navigation context stores path string and provides safe fallback logging when provider is absent

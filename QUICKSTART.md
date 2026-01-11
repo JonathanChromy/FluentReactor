@@ -26,14 +26,14 @@ npm install @fluentui/react-components @fluentui/react-icons react-hook-form zod
 
 ## Step 2: Copy Framework Files
 
-Copy the FluentForms framework into your project:
+Copy the FluentReactor framework into your project:
 
 ```bash
 # From the root of this workspace
-cp -r fluentforms/src/lib my-app/src/
-cp -r fluentforms/src/types my-app/src/
-cp -r fluentforms/src/widgets my-app/src/
-cp -r fluentforms/src/pages my-app/src/
+cp -r fluentreactor/src/lib my-app/src/
+cp -r fluentreactor/src/types my-app/src/
+cp -r fluentreactor/src/widgets my-app/src/
+cp -r fluentreactor/src/pages my-app/src/
 ```
 
 Or, if you want to use it as a linked dependency, see "Option B" below.
@@ -436,11 +436,11 @@ Instead of copying files, you can link the framework:
 
 ## Resources
 
-- **Framework README**: [fluentforms/README.md](fluentforms/README.md)
+- **Framework README**: [fluentreactor/README.md](fluentreactor/README.md)
 - **Sample App**: [sample-app/](sample-app/) - Hierarchical config example
 - **Config Loader**: [sample-app/src/utils/config-loader.ts](sample-app/src/utils/config-loader.ts)
-- **Widget Source**: [fluentforms/src/widgets/](fluentforms/src/widgets/)
-- **Type Definitions**: [fluentforms/src/types/](fluentforms/src/types/)
+- **Widget Source**: [fluentreactor/src/widgets/](fluentreactor/src/widgets/)
+- **Type Definitions**: [fluentreactor/src/types/](fluentreactor/src/types/)
 - **Fluent UI Docs**: https://fluent2.microsoft.design/
 
 ## Getting Help

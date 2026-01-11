@@ -52,15 +52,15 @@ npm run dev
 
 Visit `http://localhost:3001` to see a complete Task Manager application built entirely with JSON configuration.
 
-## What Is FluentForms?
+## What Is FluentReactor?
 
-FluentForms is a **JSON-configured React framework** that enables rapid UI development without writing JSX. The core concept:
+FluentReactor is a **JSON-configured React framework** that enables rapid UI development without writing JSX. The core concept:
 
 **Define UIs in JSON → Framework renders them using Fluent UI components**
 
 ### Core to the Framework
 
-The following components are **essential** to FluentForms:
+The following components are **essential** to FluentReactor:
 
 #### 1. Registry Systems
 - **Widget Registry** (`lib/widget-registry.ts`) - Central registration for all UI widgets
@@ -90,11 +90,11 @@ The following components are **essential** to FluentForms:
 
 ### Using the Framework
 
-Applications consume FluentForms by:
+Applications consume FluentReactor by:
 
 1. **Importing the framework**:
    ```typescript
-   import { PageRenderer, actionRegistry, useNavigation } from 'fluentforms/lib'
+   import { PageRenderer, actionRegistry, useNavigation } from 'fluentreactor/lib'
    ```
 
 2. **Defining pages in JSON**:
@@ -189,16 +189,16 @@ This framework is optimized for AI-assisted development:
 
 ## Documentation
 
-- **Framework Docs**: See [fluentforms/README.md](fluentforms/README.md)
+- **Framework Docs**: See [fluentreactor/README.md](fluentreactor/README.md)
 - **Sample App Docs**: See [sample-app/README.md](sample-app/README.md)
-- **Widget Reference**: See [fluentforms/src/widgets/](fluentforms/src/widgets/)
-- **Type Definitions**: See [fluentforms/src/types/](fluentforms/src/types/)
+- **Widget Reference**: See [fluentreactor/src/widgets/](fluentreactor/src/widgets/)
+- **Type Definitions**: See [fluentreactor/src/types/](fluentreactor/src/types/)
 
 ## Getting Started
 
 1. **Explore the framework demo**:
    ```bash
-   cd fluentforms && npm install && npm run dev
+   cd fluentreactor && npm install && npm run dev
    ```
 
 2. **Study the sample app**:
@@ -207,7 +207,7 @@ This framework is optimized for AI-assisted development:
    ```
 
 3. **Read the page configurations**:
-   - Framework demo: `fluentforms/src/App.tsx` (inline JSON, single-file approach)
+   - Framework demo: `fluentreactor/src/App.tsx` (inline JSON, single-file approach)
    - Sample app: `sample-app/src/config/` (hierarchical JSON, multi-file approach)
 
 4. **Examine the action handlers**:
@@ -215,7 +215,7 @@ This framework is optimized for AI-assisted development:
 
 5. **Build your own app**:
    - Create new folder
-   - Import FluentForms
+   - Import FluentReactor
    - Define pages in JSON
    - Register custom actions
    - Done!
@@ -251,14 +251,14 @@ This is an open framework designed for rapid development and AI collaboration. C
 
 ### Adding Widgets
 
-1. Create widget component in `fluentforms/src/widgets/`
+1. Create widget component in `fluentreactor/src/widgets/`
 2. Register in widget registry
 3. Export from barrel file
 4. Document in README
 
 ### Adding Features
 
-1. Add to core lib (`fluentforms/src/lib/`)
+1. Add to core lib (`fluentreactor/src/lib/`)
 2. Add TypeScript definitions
 3. Update documentation
 4. Add example to demo or sample app

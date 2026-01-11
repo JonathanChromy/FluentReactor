@@ -26,13 +26,13 @@
 ## Files Created/Modified
 
 **Created:**
-- `fluentforms/src/types/page.ts` - PageConfig type definition
-- `fluentforms/src/pages/PageRenderer.tsx` - Page rendering component
+- `fluentreactor/src/types/page.ts` - PageConfig type definition
+- `fluentreactor/src/pages/PageRenderer.tsx` - Page rendering component
 
 **Modified:**
-- `fluentforms/src/types/index.ts` - Export PageConfig
-- `fluentforms/src/pages/index.ts` - Export PageRenderer
-- `fluentforms/src/App.tsx` - Multi-page demo with routing
+- `fluentreactor/src/types/index.ts` - Export PageConfig
+- `fluentreactor/src/pages/index.ts` - Export PageRenderer
+- `fluentreactor/src/App.tsx` - Multi-page demo with routing
 
 ## Key Design Decisions
 

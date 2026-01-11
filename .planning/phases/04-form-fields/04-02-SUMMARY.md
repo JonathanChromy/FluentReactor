@@ -21,14 +21,14 @@ tech-stack:
 
 key-files:
   created:
-    - fluentforms/src/widgets/FormWidget.tsx
-    - fluentforms/src/lib/useField.ts
+    - fluentreactor/src/widgets/FormWidget.tsx
+    - fluentreactor/src/lib/useField.ts
   modified:
-    - fluentforms/src/widgets/InputWidget.tsx
-    - fluentforms/src/widgets/ButtonWidget.tsx
-    - fluentforms/src/widgets/index.ts
-    - fluentforms/src/lib/index.ts
-    - fluentforms/src/App.tsx
+    - fluentreactor/src/widgets/InputWidget.tsx
+    - fluentreactor/src/widgets/ButtonWidget.tsx
+    - fluentreactor/src/widgets/index.ts
+    - fluentreactor/src/lib/index.ts
+    - fluentreactor/src/App.tsx
 
 key-decisions:
   - "FormWidget logs submissions for now; future phases can route actions"
@@ -75,13 +75,13 @@ Each task was committed atomically:
 
 ## Files Created/Modified
 
-- `fluentforms/src/widgets/FormWidget.tsx` - Form provider and submit handler with optional debug panel
-- `fluentforms/src/lib/useField.ts` - Hook exposing control and errors when inside FormProvider
-- `fluentforms/src/widgets/InputWidget.tsx` - Uses Controller when form context exists
-- `fluentforms/src/widgets/ButtonWidget.tsx` - Supports button type for submit/reset
-- `fluentforms/src/widgets/index.ts` - Exports FormWidget
-- `fluentforms/src/lib/index.ts` - Exports useField
-- `fluentforms/src/App.tsx` - Demo wrapped in FormWidget with submit logging and live values
+- `fluentreactor/src/widgets/FormWidget.tsx` - Form provider and submit handler with optional debug panel
+- `fluentreactor/src/lib/useField.ts` - Hook exposing control and errors when inside FormProvider
+- `fluentreactor/src/widgets/InputWidget.tsx` - Uses Controller when form context exists
+- `fluentreactor/src/widgets/ButtonWidget.tsx` - Supports button type for submit/reset
+- `fluentreactor/src/widgets/index.ts` - Exports FormWidget
+- `fluentreactor/src/lib/index.ts` - Exports useField
+- `fluentreactor/src/App.tsx` - Demo wrapped in FormWidget with submit logging and live values
 
 ## Decisions Made
 

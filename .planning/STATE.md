@@ -67,7 +67,7 @@ Recent decisions affecting current work:
 - **AbortController cleanup** - Proper lifecycle handling for async operations
 - **Hierarchical JSON config** - TopNavigation → Section → Page structure mirrors file hierarchy
 - **Config loader pattern** - assembleAppConfig() uses synchronous imports, maps for O(1) lookup
-- **registerAction/registerWidget** - Convenience exports from fluentforms for easier registration
+- **registerAction/registerWidget** - Convenience exports from fluentreactor for easier registration
 
 ### Deferred Issues
 

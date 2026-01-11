@@ -117,7 +117,7 @@ const PAGES: Record<string, PageConfig> = {
     id: 'overview-page',
     title: 'Overview',
     path: '/overview',
-    description: 'Overview of FluentForms capabilities',
+    description: 'Overview of FluentReactor capabilities',
     layout: {
       id: 'overview-root',
       type: 'container',
@@ -136,7 +136,7 @@ const PAGES: Record<string, PageConfig> = {
                 {
                   id: 'overview-heading',
                   type: 'text',
-                  props: { content: 'FluentForms Overview', size: 700, weight: 'bold' },
+                  props: { content: 'FluentReactor Overview', size: 700, weight: 'bold' },
                 },
                 {
                   id: 'overview-description',
@@ -788,7 +788,7 @@ function PageRouter() {
       >
         <div style={{ maxWidth: '1200px', margin: '0 auto' }}>
           <div style={{ display: 'flex', gap: '16px', alignItems: 'center' }}>
-            <strong style={{ marginRight: '16px' }}>FluentForms</strong>
+            <strong style={{ marginRight: '16px' }}>FluentReactor</strong>
             {['Overview', 'Forms', 'Layouts', 'Data Demo', 'Theming'].map((label, idx) => {
               const pagePath = `/${label.toLowerCase().replace(/\s+/g, '-')}`
               const isActive = path === pagePath

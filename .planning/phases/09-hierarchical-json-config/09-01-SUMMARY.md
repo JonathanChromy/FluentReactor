@@ -31,7 +31,7 @@ key-files:
     - sample-app/src/types/config.ts
     - sample-app/src/App.tsx
   modified:
-    - fluentforms/src/lib/index.ts
+    - fluentreactor/src/lib/index.ts
 
 key-decisions:
   - "Hierarchical config: TopNavigation.json → section/section.json → section/page/page.json"
@@ -86,7 +86,7 @@ Each task was committed atomically:
 ## Files Created/Modified
 
 **Created:**
-- `sample-app/package.json` - Project dependencies (React 19, fluentforms local link)
+- `sample-app/package.json` - Project dependencies (React 19, fluentreactor local link)
 - `sample-app/tsconfig.json` - TypeScript config with path aliases
 - `sample-app/vite.config.ts` - Vite config on port 3001
 - `sample-app/index.html` - HTML shell
@@ -106,7 +106,7 @@ Each task was committed atomically:
 - `sample-app/src/App.tsx` - Main app with navigation and routing
 
 **Modified:**
-- `fluentforms/src/lib/index.ts` - Added registerAction/registerWidget exports
+- `fluentreactor/src/lib/index.ts` - Added registerAction/registerWidget exports
 
 ## Decisions Made
 
@@ -115,7 +115,7 @@ Each task was committed atomically:
 - **Path convention:** /section/page pattern (e.g., /dashboard/overview)
 - **Navigation actions:** Custom actions (navigate-to-section, navigate-to-page) registered to handle top nav and side nav clicks
 - **Widget IDs required:** All page.json layout widgets need unique IDs for rendering
-- **Convenience exports:** Added registerAction and registerWidget as top-level exports from fluentforms
+- **Convenience exports:** Added registerAction and registerWidget as top-level exports from fluentreactor
 
 ## Deviations from Plan
 
@@ -137,11 +137,11 @@ Each task was committed atomically:
 - **Verification:** Build passes, actions work correctly
 - **Committed in:** 0608a20 (Task 3 commit)
 
-**3. [Rule 3 - Blocking] Exported registerAction/registerWidget from fluentforms**
+**3. [Rule 3 - Blocking] Exported registerAction/registerWidget from fluentreactor**
 - **Found during:** Task 3 (App.tsx implementation)
-- **Issue:** Could not import registerAction from fluentforms library
-- **Fix:** Added convenience exports in fluentforms/src/lib/index.ts binding registry methods
-- **Files modified:** fluentforms/src/lib/index.ts
+- **Issue:** Could not import registerAction from fluentreactor library
+- **Fix:** Added convenience exports in fluentreactor/src/lib/index.ts binding registry methods
+- **Files modified:** fluentreactor/src/lib/index.ts
 - **Verification:** Import works, actions register successfully
 - **Committed in:** 0608a20 (Task 3 commit)
 
@@ -156,7 +156,7 @@ None - all planned work completed successfully. Build and dev server run without
 
 ## Next Step
 
-**Phase complete!** All 9 phases of the FluentForms framework are now complete:
+**Phase complete!** All 9 phases of the FluentReactor framework are now complete:
 1. ✅ Foundation - Base widget system
 2. ✅ Core Widgets - Text, Button, Input
 3. ✅ Layout System - Stack, Container, Grid

@@ -21,11 +21,11 @@ tech-stack:
 
 key-files:
   created:
-    - fluentforms/src/widgets/TextWidget.tsx
-    - fluentforms/src/widgets/ButtonWidget.tsx
+    - fluentreactor/src/widgets/TextWidget.tsx
+    - fluentreactor/src/widgets/ButtonWidget.tsx
   modified:
-    - fluentforms/src/widgets/index.ts
-    - fluentforms/src/App.tsx
+    - fluentreactor/src/widgets/index.ts
+    - fluentreactor/src/App.tsx
 
 key-decisions:
   - "Widgets self-register on import"
@@ -71,10 +71,10 @@ Each task was committed atomically:
 
 ## Files Created/Modified
 
-- `fluentforms/src/widgets/TextWidget.tsx` - Text display widget with Fluent UI
-- `fluentforms/src/widgets/ButtonWidget.tsx` - Button action widget with Fluent UI
-- `fluentforms/src/widgets/index.ts` - Export barrel for widgets
-- `fluentforms/src/App.tsx` - Demo page with JSON-configured widgets
+- `fluentreactor/src/widgets/TextWidget.tsx` - Text display widget with Fluent UI
+- `fluentreactor/src/widgets/ButtonWidget.tsx` - Button action widget with Fluent UI
+- `fluentreactor/src/widgets/index.ts` - Export barrel for widgets
+- `fluentreactor/src/App.tsx` - Demo page with JSON-configured widgets
 
 ## Decisions Made
 
@@ -99,3 +99,4 @@ None.
 ---
 *Phase: 02-core-widgets*
 *Completed: 2026-01-09*
+
