@@ -68,6 +68,9 @@ Recent decisions affecting current work:
 
 None yet.
 
+### Roadmap Evolution
+- Phase 9 added: Hierarchical JSON Config - Separate JSON files with navigation hierarchy
+
 ### Blockers/Concerns
 
 None yet.
