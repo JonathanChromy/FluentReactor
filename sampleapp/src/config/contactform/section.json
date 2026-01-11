@@ -1,0 +1,8 @@
+{
+  "id": "contactform",
+  "label": "Contact Form",
+  "items": [
+    { "id": "contact", "label": "Get in Touch", "page": "contact" }
+  ],
+  "defaultPage": "contact"
+}

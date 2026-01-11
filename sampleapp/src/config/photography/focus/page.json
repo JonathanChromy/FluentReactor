@@ -1,0 +1,145 @@
+{
+  "id": "photo-focus",
+  "title": "Focus & Depth",
+  "path": "/photography/focus",
+  "layout": {
+    "id": "root",
+    "type": "stack",
+    "props": {
+      "direction": "vertical",
+      "gap": "lg",
+      "padding": "lg"
+    },
+    "children": [
+      {
+        "id": "header",
+        "type": "text",
+        "props": {
+          "content": "Focus and Depth of Field",
+          "size": 900
+        }
+      },
+      {
+        "id": "intro",
+        "type": "text",
+        "props": {
+          "content": "Sharp focus is critical in photography. Understanding where to focus and how depth of field works is essential for creating compelling images."
+        }
+      },
+      {
+        "id": "section-1",
+        "type": "text",
+        "props": {
+          "content": "Autofocus vs Manual Focus",
+          "size": 800
+        }
+      },
+      {
+        "id": "focus-desc",
+        "type": "text",
+        "props": {
+          "content": "Autofocus (AF) is fast and convenient for most situations. Manual focus (MF) gives complete control and is useful when AF struggles (low light, fast-moving subjects). Most cameras let you focus and recompose: focus on your subject, then recompose the frame while holding focus."
+        }
+      },
+      {
+        "id": "section-2",
+        "type": "text",
+        "props": {
+          "content": "Focus Modes",
+          "size": 800
+        }
+      },
+      {
+        "id": "focus-modes-list",
+        "type": "stack",
+        "props": {
+          "direction": "vertical",
+          "gap": "md"
+        },
+        "children": [
+          {
+            "id": "mode-1",
+            "type": "text",
+            "props": {
+              "content": "Single AF: Focuses once when you press the button. Good for static subjects"
+            }
+          },
+          {
+            "id": "mode-2",
+            "type": "text",
+            "props": {
+              "content": "Continuous AF: Refocuses constantly. Good for moving subjects like sports or wildlife"
+            }
+          },
+          {
+            "id": "mode-3",
+            "type": "text",
+            "props": {
+              "content": "Autofocus Area: Choose single point, zone, or full frame focusing"
+            }
+          }
+        ]
+      },
+      {
+        "id": "section-3",
+        "type": "text",
+        "props": {
+          "content": "Depth of Field (DOF)",
+          "size": 800
+        }
+      },
+      {
+        "id": "dof-factors",
+        "type": "text",
+        "props": {
+          "content": "Depth of field is the area in front and behind your focus point that appears sharp. It's affected by aperture (wider apertures = shallower DOF), focal length (longer lenses = shallower DOF), and distance from subject (closer = shallower DOF)."
+        }
+      },
+      {
+        "id": "section-4",
+        "type": "text",
+        "props": {
+          "content": "Shallow Depth of Field",
+          "size": 800
+        }
+      },
+      {
+        "id": "shallow-desc",
+        "type": "text",
+        "props": {
+          "content": "Creates a blurry background (bokeh) that separates the subject from the background. Perfect for portraits and macro photography. Use wide apertures (f/1.8-f/4), longer focal lengths, or get closer to your subject."
+        }
+      },
+      {
+        "id": "section-5",
+        "type": "text",
+        "props": {
+          "content": "Deep Depth of Field",
+          "size": 800
+        }
+      },
+      {
+        "id": "deep-desc",
+        "type": "text",
+        "props": {
+          "content": "Keeps everything sharp from foreground to background. Essential for landscapes. Use narrow apertures (f/8-f/16), shorter focal lengths, and use hyperfocal distance techniques for maximum sharpness."
+        }
+      },
+      {
+        "id": "section-6",
+        "type": "text",
+        "props": {
+          "content": "Sharpness and Blur",
+          "size": 800
+        }
+      },
+      {
+        "id": "sharp-desc",
+        "type": "text",
+        "props": {
+          "content": "Sharp, well-focused images are crisp and detailed. Blur from poor focus looks like mistakes. Intentional motion blur or out-of-focus backgrounds (bokeh) add creative depth and can enhance your composition."
+        }
+      }
+    ]
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "id": "photography",
+  "label": "Photography",
+  "items": [
+    { "id": "basics", "label": "Basics", "page": "basics" },
+    { "id": "exposure", "label": "Exposure", "page": "exposure" },
+    { "id": "composition", "label": "Composition", "page": "composition" },
+    { "id": "lighting", "label": "Lighting", "page": "lighting" },
+    { "id": "focus", "label": "Focus & Depth", "page": "focus" },
+    { "id": "color", "label": "Color & White Balance", "page": "color" },
+    { "id": "editing", "label": "Editing Basics", "page": "editing" },
+    { "id": "tips", "label": "Pro Tips", "page": "tips" }
+  ],
+  "defaultPage": "basics"
+}

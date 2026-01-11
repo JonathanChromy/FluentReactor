@@ -1,0 +1,168 @@
+{
+  "id": "photo-color",
+  "title": "Color & White Balance",
+  "path": "/photography/color",
+  "layout": {
+    "id": "root",
+    "type": "stack",
+    "props": {
+      "direction": "vertical",
+      "gap": "lg",
+      "padding": "lg"
+    },
+    "children": [
+      {
+        "id": "header",
+        "type": "text",
+        "props": {
+          "content": "Color and White Balance",
+          "size": 900
+        }
+      },
+      {
+        "id": "intro",
+        "type": "text",
+        "props": {
+          "content": "Color temperature and white balance are crucial for natural-looking photos. Master these concepts and your images will look professional."
+        }
+      },
+      {
+        "id": "section-1",
+        "type": "text",
+        "props": {
+          "content": "Color Temperature",
+          "size": 800
+        }
+      },
+      {
+        "id": "temp-desc",
+        "type": "text",
+        "props": {
+          "content": "Color temperature is measured in Kelvin (K). Lower values (2000K-3000K) are warm (orange/reddish). Higher values (5000K-8000K) are cool (blue). Sunlight varies throughout the day: sunrise is warm, midday is neutral, and shade is cool."
+        }
+      },
+      {
+        "id": "section-2",
+        "type": "text",
+        "props": {
+          "content": "White Balance Presets",
+          "size": 800
+        }
+      },
+      {
+        "id": "presets-list",
+        "type": "stack",
+        "props": {
+          "direction": "vertical",
+          "gap": "md"
+        },
+        "children": [
+          {
+            "id": "preset-1",
+            "type": "text",
+            "props": {
+              "content": "Auto WB: Camera guesses, can be unreliable in difficult lighting"
+            }
+          },
+          {
+            "id": "preset-2",
+            "type": "text",
+            "props": {
+              "content": "Daylight: ~5500K, good for outdoor midday shots"
+            }
+          },
+          {
+            "id": "preset-3",
+            "type": "text",
+            "props": {
+              "content": "Cloudy: ~6500K, warmer than daylight for overcast days"
+            }
+          },
+          {
+            "id": "preset-4",
+            "type": "text",
+            "props": {
+              "content": "Tungsten: ~3000K, for indoor incandescent lighting"
+            }
+          },
+          {
+            "id": "preset-5",
+            "type": "text",
+            "props": {
+              "content": "Fluorescent: ~4200K, for artificial indoor lighting"
+            }
+          }
+        ]
+      },
+      {
+        "id": "section-3",
+        "type": "text",
+        "props": {
+          "content": "Custom White Balance",
+          "size": 800
+        }
+      },
+      {
+        "id": "custom-desc",
+        "type": "text",
+        "props": {
+          "content": "For accurate colors, use a gray card or white balance target in the lighting you'll be shooting. Photograph the target, then set that as your custom white balance. This is the most accurate method."
+        }
+      },
+      {
+        "id": "section-4",
+        "type": "text",
+        "props": {
+          "content": "Color Theory",
+          "size": 800
+        }
+      },
+      {
+        "id": "theory-list",
+        "type": "stack",
+        "props": {
+          "direction": "vertical",
+          "gap": "md"
+        },
+        "children": [
+          {
+            "id": "theory-1",
+            "type": "text",
+            "props": {
+              "content": "Complementary Colors: Opposite on color wheel, create vibrant contrast"
+            }
+          },
+          {
+            "id": "theory-2",
+            "type": "text",
+            "props": {
+              "content": "Analogous Colors: Next to each other on wheel, create harmonious compositions"
+            }
+          },
+          {
+            "id": "theory-3",
+            "type": "text",
+            "props": {
+              "content": "Saturation: More saturation = more vivid colors. Less saturation = muted tones"
+            }
+          }
+        ]
+      },
+      {
+        "id": "section-5",
+        "type": "text",
+        "props": {
+          "content": "Creative White Balance",
+          "size": 800
+        }
+      },
+      {
+        "id": "creative-desc",
+        "type": "text",
+        "props": {
+          "content": "Don't always aim for perfect white balance. Cool tones add drama and mood. Warm tones feel cozy and nostalgic. Experiment with white balance to convey emotion in your photos."
+        }
+      }
+    ]
+  }
+}

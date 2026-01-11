@@ -1,0 +1,137 @@
+{
+  "id": "photo-lighting",
+  "title": "Lighting",
+  "path": "/photography/lighting",
+  "layout": {
+    "id": "root",
+    "type": "stack",
+    "props": {
+      "direction": "vertical",
+      "gap": "lg",
+      "padding": "lg"
+    },
+    "children": [
+      {
+        "id": "header",
+        "type": "text",
+        "props": {
+          "content": "Lighting Essentials",
+          "size": 900
+        }
+      },
+      {
+        "id": "intro",
+        "type": "text",
+        "props": {
+          "content": "Light is everything in photography. Understanding how to use light will dramatically improve your images."
+        }
+      },
+      {
+        "id": "section-1",
+        "type": "text",
+        "props": {
+          "content": "Golden Hour",
+          "size": 800
+        }
+      },
+      {
+        "id": "golden-desc",
+        "type": "text",
+        "props": {
+          "content": "The golden hour occurs during the first hour after sunrise and the hour before sunset. The sun is low on the horizon, producing warm, soft, directional light that's flattering for portraits and landscapes. It's considered the best time for outdoor photography."
+        }
+      },
+      {
+        "id": "section-2",
+        "type": "text",
+        "props": {
+          "content": "Blue Hour",
+          "size": 800
+        }
+      },
+      {
+        "id": "blue-desc",
+        "type": "text",
+        "props": {
+          "content": "The blue hour is the twilight period just after sunset or before sunrise when the sun is below the horizon. The sky takes on deep blue tones while ambient light is still visible. It's perfect for architectural and urban photography."
+        }
+      },
+      {
+        "id": "section-3",
+        "type": "text",
+        "props": {
+          "content": "Directional Light",
+          "size": 800
+        }
+      },
+      {
+        "id": "directional-list",
+        "type": "stack",
+        "props": {
+          "direction": "vertical",
+          "gap": "md"
+        },
+        "children": [
+          {
+            "id": "dir-1",
+            "type": "text",
+            "props": {
+              "content": "Front Lighting: Light comes from behind the camera, evenly lighting the subject"
+            }
+          },
+          {
+            "id": "dir-2",
+            "type": "text",
+            "props": {
+              "content": "Side Lighting: Light comes from the side, creating shadows and texture"
+            }
+          },
+          {
+            "id": "dir-3",
+            "type": "text",
+            "props": {
+              "content": "Back Lighting: Light comes from behind the subject, creating silhouettes or rim light"
+            }
+          },
+          {
+            "id": "dir-4",
+            "type": "text",
+            "props": {
+              "content": "Top Lighting: Light comes from above, often creating unflattering shadows (midday sun)"
+            }
+          }
+        ]
+      },
+      {
+        "id": "section-4",
+        "type": "text",
+        "props": {
+          "content": "Diffusion and Reflection",
+          "size": 800
+        }
+      },
+      {
+        "id": "diffusion-desc",
+        "type": "text",
+        "props": {
+          "content": "Use diffusers to soften harsh light, and reflectors to bounce light into shadows. You can use simple materials like white cloth, foam boards, or even clouds to modify light."
+        }
+      },
+      {
+        "id": "section-5",
+        "type": "text",
+        "props": {
+          "content": "Flash Photography",
+          "size": 800
+        }
+      },
+      {
+        "id": "flash-desc",
+        "type": "text",
+        "props": {
+          "content": "Built-in flash can fill shadows and add catch lights in eyes for portraits. External flashes give more control. Learn bouncing (pointing at walls/ceilings) and diffusing to avoid harsh, unflattering light."
+        }
+      }
+    ]
+  }
+}

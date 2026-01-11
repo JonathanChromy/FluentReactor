@@ -1,0 +1,130 @@
+{
+  "id": "photo-exposure",
+  "title": "Exposure",
+  "path": "/photography/exposure",
+  "layout": {
+    "id": "root",
+    "type": "stack",
+    "props": {
+      "direction": "vertical",
+      "gap": "lg",
+      "padding": "lg"
+    },
+    "children": [
+      {
+        "id": "header",
+        "type": "text",
+        "props": {
+          "content": "Mastering Exposure",
+          "size": 900
+        }
+      },
+      {
+        "id": "intro",
+        "type": "text",
+        "props": {
+          "content": "Exposure is about controlling how much light hits your camera sensor. Get this right, and your images will have proper brightness and detail."
+        }
+      },
+      {
+        "id": "section-1",
+        "type": "text",
+        "props": {
+          "content": "Aperture (f-stops)",
+          "size": 800
+        }
+      },
+      {
+        "id": "aperture-desc",
+        "type": "text",
+        "props": {
+          "content": "Aperture controls how wide the lens opening is. Smaller f-numbers (f/1.8) mean wider openings and more light. Larger f-numbers (f/16) mean narrower openings and less light. Aperture also affects depth of field - wider apertures create blurrier backgrounds."
+        }
+      },
+      {
+        "id": "section-2",
+        "type": "text",
+        "props": {
+          "content": "Shutter Speed",
+          "size": 800
+        }
+      },
+      {
+        "id": "shutter-desc",
+        "type": "text",
+        "props": {
+          "content": "Shutter speed controls how long the sensor is exposed to light. Fast speeds (1/1000s) freeze action and require bright light. Slow speeds (1s) allow motion blur and work in low light. The relationship is inverse - faster speeds need more light, slower speeds need less."
+        }
+      },
+      {
+        "id": "section-3",
+        "type": "text",
+        "props": {
+          "content": "ISO (Sensor Sensitivity)",
+          "size": 800
+        }
+      },
+      {
+        "id": "iso-desc",
+        "type": "text",
+        "props": {
+          "content": "ISO determines how sensitive your sensor is to light. Low ISO (100-400) produces clean images but needs bright light. High ISO (3200+) helps in dark conditions but introduces noise. Modern cameras handle high ISO better, but it's still best to use the lowest ISO possible."
+        }
+      },
+      {
+        "id": "section-4",
+        "type": "text",
+        "props": {
+          "content": "Metering Modes",
+          "size": 800
+        }
+      },
+      {
+        "id": "metering-list",
+        "type": "stack",
+        "props": {
+          "direction": "vertical",
+          "gap": "md"
+        },
+        "children": [
+          {
+            "id": "meter-1",
+            "type": "text",
+            "props": {
+              "content": "Matrix/Evaluative: Meters the entire frame evenly"
+            }
+          },
+          {
+            "id": "meter-2",
+            "type": "text",
+            "props": {
+              "content": "Center-Weighted: Prioritizes the center of the frame"
+            }
+          },
+          {
+            "id": "meter-3",
+            "type": "text",
+            "props": {
+              "content": "Spot: Meters only a small area, great for precise control"
+            }
+          }
+        ]
+      },
+      {
+        "id": "section-5",
+        "type": "text",
+        "props": {
+          "content": "Exposure Compensation",
+          "size": 800
+        }
+      },
+      {
+        "id": "exposure-comp",
+        "type": "text",
+        "props": {
+          "content": "Use exposure compensation (±EV) to override the camera's metering if it's not giving you the results you want. Increase exposure for brighter images, decrease for darker images."
+        }
+      }
+    ]
+  }
+}

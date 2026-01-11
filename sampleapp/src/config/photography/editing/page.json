@@ -1,0 +1,190 @@
+{
+  "id": "photo-editing",
+  "title": "Editing Basics",
+  "path": "/photography/editing",
+  "layout": {
+    "id": "root",
+    "type": "stack",
+    "props": {
+      "direction": "vertical",
+      "gap": "lg",
+      "padding": "lg"
+    },
+    "children": [
+      {
+        "id": "header",
+        "type": "text",
+        "props": {
+          "content": "Photo Editing Basics",
+          "size": 900
+        }
+      },
+      {
+        "id": "intro",
+        "type": "text",
+        "props": {
+          "content": "Good editing enhances your photos without making them look unnatural. Learn the fundamentals of post-processing."
+        }
+      },
+      {
+        "id": "section-1",
+        "type": "text",
+        "props": {
+          "content": "RAW vs JPEG",
+          "size": 800
+        }
+      },
+      {
+        "id": "raw-desc",
+        "type": "text",
+        "props": {
+          "content": "RAW files contain all sensor data with no processing applied. They offer maximum flexibility in editing but require post-processing. JPEG is processed, compressed, and ready to use immediately. For serious photography, shoot RAW."
+        }
+      },
+      {
+        "id": "section-2",
+        "type": "text",
+        "props": {
+          "content": "Basic Adjustments",
+          "size": 800
+        }
+      },
+      {
+        "id": "adjustments-list",
+        "type": "stack",
+        "props": {
+          "direction": "vertical",
+          "gap": "md"
+        },
+        "children": [
+          {
+            "id": "adj-1",
+            "type": "text",
+            "props": {
+              "content": "Exposure: Make images brighter or darker"
+            }
+          },
+          {
+            "id": "adj-2",
+            "type": "text",
+            "props": {
+              "content": "Contrast: Increase difference between light and dark areas"
+            }
+          },
+          {
+            "id": "adj-3",
+            "type": "text",
+            "props": {
+              "content": "Highlights/Shadows: Recover detail in bright or dark areas"
+            }
+          },
+          {
+            "id": "adj-4",
+            "type": "text",
+            "props": {
+              "content": "Saturation: Increase or decrease color intensity"
+            }
+          },
+          {
+            "id": "adj-5",
+            "type": "text",
+            "props": {
+              "content": "Vibrance: Similar to saturation but affects muted colors less"
+            }
+          }
+        ]
+      },
+      {
+        "id": "section-3",
+        "type": "text",
+        "props": {
+          "content": "White Balance in Editing",
+          "size": 800
+        }
+      },
+      {
+        "id": "wb-edit",
+        "type": "text",
+        "props": {
+          "content": "Adjust color temperature and tint in post-processing to fix white balance issues from shooting. RAW files are much more forgiving than JPEGs when correcting white balance."
+        }
+      },
+      {
+        "id": "section-4",
+        "type": "text",
+        "props": {
+          "content": "Cropping and Straightening",
+          "size": 800
+        }
+      },
+      {
+        "id": "crop-desc",
+        "type": "text",
+        "props": {
+          "content": "Crop to improve composition by removing distracting elements. Straighten horizons that aren't level. Cropping is one of the most powerful editing tools to improve weak compositions."
+        }
+      },
+      {
+        "id": "section-5",
+        "type": "text",
+        "props": {
+          "content": "Sharpening",
+          "size": 800
+        }
+      },
+      {
+        "id": "sharp-edit",
+        "type": "text",
+        "props": {
+          "content": "Apply subtle sharpening to bring out detail. Over-sharpening creates halos and unnatural-looking images. Always sharpen as a final step and apply only as much as needed."
+        }
+      },
+      {
+        "id": "section-6",
+        "type": "text",
+        "props": {
+          "content": "Popular Editing Software",
+          "size": 800
+        }
+      },
+      {
+        "id": "software-list",
+        "type": "stack",
+        "props": {
+          "direction": "vertical",
+          "gap": "md"
+        },
+        "children": [
+          {
+            "id": "soft-1",
+            "type": "text",
+            "props": {
+              "content": "Adobe Lightroom: Best for photographers, excellent for RAW processing"
+            }
+          },
+          {
+            "id": "soft-2",
+            "type": "text",
+            "props": {
+              "content": "Adobe Photoshop: More advanced, for detailed retouching"
+            }
+          },
+          {
+            "id": "soft-3",
+            "type": "text",
+            "props": {
+              "content": "Capture One: Professional alternative to Lightroom"
+            }
+          },
+          {
+            "id": "soft-4",
+            "type": "text",
+            "props": {
+              "content": "Free options: Darktable, RawTherapee, GIMP"
+            }
+          }
+        ]
+      }
+    ]
+  }
+}

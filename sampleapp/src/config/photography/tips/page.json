@@ -1,0 +1,151 @@
+{
+  "id": "photo-tips",
+  "title": "Pro Tips",
+  "path": "/photography/tips",
+  "layout": {
+    "id": "root",
+    "type": "stack",
+    "props": {
+      "direction": "vertical",
+      "gap": "lg",
+      "padding": "lg"
+    },
+    "children": [
+      {
+        "id": "header",
+        "type": "text",
+        "props": {
+          "content": "Professional Photography Tips",
+          "size": 900
+        }
+      },
+      {
+        "id": "intro",
+        "type": "text",
+        "props": {
+          "content": "These advanced techniques and habits will separate your work from the crowd."
+        }
+      },
+      {
+        "id": "section-1",
+        "type": "text",
+        "props": {
+          "content": "Shoot in Manual Mode",
+          "size": 800
+        }
+      },
+      {
+        "id": "manual-desc",
+        "type": "text",
+        "props": {
+          "content": "Once you understand the exposure triangle, shoot in manual (M) mode. This gives you complete control and helps you understand the relationship between aperture, shutter speed, and ISO. You'll make better creative decisions."
+        }
+      },
+      {
+        "id": "section-2",
+        "type": "text",
+        "props": {
+          "content": "Study Light Constantly",
+          "size": 800
+        }
+      },
+      {
+        "id": "light-desc",
+        "type": "text",
+        "props": {
+          "content": "Observe how light changes throughout the day. Watch how it interacts with different surfaces. Understanding light is the foundation of great photography. The best photographers are obsessed with light."
+        }
+      },
+      {
+        "id": "section-3",
+        "type": "text",
+        "props": {
+          "content": "Shoot Every Day",
+          "size": 800
+        }
+      },
+      {
+        "id": "daily-desc",
+        "type": "text",
+        "props": {
+          "content": "Photography is a skill that improves with practice. Commit to shooting regularly, even if it's just with your phone. Consistency builds muscle memory and creative instincts."
+        }
+      },
+      {
+        "id": "section-4",
+        "type": "text",
+        "props": {
+          "content": "Learn From Others",
+          "size": 800
+        }
+      },
+      {
+        "id": "learn-desc",
+        "type": "text",
+        "props": {
+          "content": "Study the work of photographers you admire. Analyze their composition, lighting, and how they tell stories. Follow photographers on social media, watch tutorials, read books. Learning from the masters accelerates your growth."
+        }
+      },
+      {
+        "id": "section-5",
+        "type": "text",
+        "props": {
+          "content": "Review and Critique Your Work",
+          "size": 800
+        }
+      },
+      {
+        "id": "review-desc",
+        "type": "text",
+        "props": {
+          "content": "Be honest about your images. Identify what works and what doesn't. Show your work to other photographers for feedback. Growth comes from honest self-critique."
+        }
+      },
+      {
+        "id": "section-6",
+        "type": "text",
+        "props": {
+          "content": "Invest in a Good Tripod",
+          "size": 800
+        }
+      },
+      {
+        "id": "tripod-desc",
+        "type": "text",
+        "props": {
+          "content": "A sturdy tripod enables sharp images in low light, long exposures, self-portraits, and panoramas. It also forces you to slow down and think about composition more carefully."
+        }
+      },
+      {
+        "id": "section-7",
+        "type": "text",
+        "props": {
+          "content": "Develop Your Style",
+          "size": 800
+        }
+      },
+      {
+        "id": "style-desc",
+        "type": "text",
+        "props": {
+          "content": "Consistency in editing, subject choice, and composition creates a recognizable style. This doesn't mean copying others—it means developing a personal vision and aesthetic that sets your work apart."
+        }
+      },
+      {
+        "id": "section-8",
+        "type": "text",
+        "props": {
+          "content": "Consider Backup Solutions",
+          "size": 800
+        }
+      },
+      {
+        "id": "backup-desc",
+        "type": "text",
+        "props": {
+          "content": "Your photos are irreplaceable. Have a robust backup system with multiple copies stored in different locations. The 3-2-1 rule: 3 copies, 2 different types of media, 1 offsite."
+        }
+      }
+    ]
+  }
+}

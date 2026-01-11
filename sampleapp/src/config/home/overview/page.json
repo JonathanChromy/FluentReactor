@@ -1,0 +1,183 @@
+{
+  "id": "home-overview",
+  "title": "Welcome to Photography Central",
+  "path": "/home/overview",
+  "layout": {
+    "id": "root",
+    "type": "stack",
+    "props": {
+      "direction": "vertical",
+      "gap": "lg",
+      "padding": "lg"
+    },
+    "children": [
+      {
+        "id": "header",
+        "type": "text",
+        "props": {
+          "content": "Welcome to Photography Central",
+          "size": 900
+        }
+      },
+      {
+        "id": "tagline",
+        "type": "text",
+        "props": {
+          "content": "Learn the art and science of photography",
+          "size": 700
+        }
+      },
+      {
+        "id": "intro",
+        "type": "container",
+        "props": {
+          "maxWidth": "lg",
+          "padding": "md"
+        },
+        "children": [
+          {
+            "id": "description",
+            "type": "text",
+            "props": {
+              "content": "This is your comprehensive guide to mastering photography. Whether you're just starting out with a smartphone camera or you've invested in professional gear, this site has something for everyone."
+            }
+          }
+        ]
+      },
+      {
+        "id": "sections-title",
+        "type": "text",
+        "props": {
+          "content": "What You'll Find Here",
+          "size": 800
+        }
+      },
+      {
+        "id": "sections-grid",
+        "type": "grid",
+        "props": {
+          "columns": 3,
+          "gap": "lg"
+        },
+        "children": [
+          {
+            "id": "photography-card",
+            "type": "container",
+            "props": {
+              "padding": "lg",
+              "border": true
+            },
+            "children": [
+              {
+                "id": "photo-title",
+                "type": "text",
+                "props": {
+                  "content": "Photography Guide",
+                  "size": 700
+                }
+              },
+              {
+                "id": "photo-desc",
+                "type": "text",
+                "props": {
+                  "content": "Explore 8 comprehensive sections covering everything from camera basics to advanced editing techniques. Learn about exposure, composition, lighting, focus, color theory, and professional tips."
+                }
+              },
+              {
+                "id": "photo-btn",
+                "type": "button",
+                "props": {
+                  "label": "Explore Photography",
+                  "appearance": "primary",
+                  "onAction": "navigate",
+                  "actionData": "/photography/basics"
+                }
+              }
+            ]
+          },
+          {
+            "id": "contact-card",
+            "type": "container",
+            "props": {
+              "padding": "lg",
+              "border": true
+            },
+            "children": [
+              {
+                "id": "contact-title",
+                "type": "text",
+                "props": {
+                  "content": "Get in Touch",
+                  "size": 700
+                }
+              },
+              {
+                "id": "contact-desc",
+                "type": "text",
+                "props": {
+                  "content": "Have questions? Share your photography journey with us. Our contact form showcases various input fields and form controls to help you send us your thoughts and feedback."
+                }
+              },
+              {
+                "id": "contact-btn",
+                "type": "button",
+                "props": {
+                  "label": "Contact Us",
+                  "appearance": "primary",
+                  "onAction": "navigate",
+                  "actionData": "/contactform/contact"
+                }
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "features-title",
+        "type": "text",
+        "props": {
+          "content": "Features",
+          "size": 800
+        }
+      },
+      {
+        "id": "features-list",
+        "type": "stack",
+        "props": {
+          "direction": "vertical",
+          "gap": "md"
+        },
+        "children": [
+          {
+            "id": "feature-1",
+            "type": "text",
+            "props": {
+              "content": "✓ Comprehensive guides covering all aspects of photography"
+            }
+          },
+          {
+            "id": "feature-2",
+            "type": "text",
+            "props": {
+              "content": "✓ Learn at your own pace with organized sections"
+            }
+          },
+          {
+            "id": "feature-3",
+            "type": "text",
+            "props": {
+              "content": "✓ Interactive contact form demonstrating FluentForms capabilities"
+            }
+          },
+          {
+            "id": "feature-4",
+            "type": "text",
+            "props": {
+              "content": "✓ Beautiful, responsive design powered by Fluent UI"
+            }
+          }
+        ]
+      }
+    ]
+  }
+}

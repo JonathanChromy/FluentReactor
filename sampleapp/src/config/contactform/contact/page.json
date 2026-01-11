@@ -1,0 +1,304 @@
+{
+  "id": "contact-form-page",
+  "title": "Contact Us",
+  "path": "/contactform/contact",
+  "layout": {
+    "id": "root",
+    "type": "stack",
+    "props": {
+      "direction": "vertical",
+      "gap": "lg",
+      "padding": "lg"
+    },
+    "children": [
+      {
+        "id": "header",
+        "type": "text",
+        "props": {
+          "content": "Get in Touch",
+          "size": 900
+        }
+      },
+      {
+        "id": "description",
+        "type": "text",
+        "props": {
+          "content": "Have a photography question? Want to share your work? Found an error in our guides? We'd love to hear from you! Fill out the form below and we'll get back to you as soon as possible."
+        }
+      },
+      {
+        "id": "contact-form",
+        "type": "form",
+        "props": {
+          "onSubmit": "submit-contact-form"
+        },
+        "children": [
+          {
+            "id": "form-grid",
+            "type": "grid",
+            "props": {
+              "columns": 2,
+              "gap": "md"
+            },
+            "children": [
+              {
+                "id": "name-field",
+                "type": "field",
+                "props": {
+                  "label": "Full Name",
+                  "required": true
+                },
+                "children": [
+                  {
+                    "id": "name-input",
+                    "type": "input",
+                    "props": {
+                      "name": "fullName",
+                      "placeholder": "John Doe"
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "email-field",
+                "type": "field",
+                "props": {
+                  "label": "Email Address",
+                  "required": true
+                },
+                "children": [
+                  {
+                    "id": "email-input",
+                    "type": "input",
+                    "props": {
+                      "name": "email",
+                      "type": "email",
+                      "placeholder": "john@example.com"
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "phone-field",
+                "type": "field",
+                "props": {
+                  "label": "Phone (Optional)"
+                },
+                "children": [
+                  {
+                    "id": "phone-input",
+                    "type": "input",
+                    "props": {
+                      "name": "phone",
+                      "type": "tel",
+                      "placeholder": "+1 (555) 123-4567"
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "subject-field",
+                "type": "field",
+                "props": {
+                  "label": "Subject",
+                  "required": true
+                },
+                "children": [
+                  {
+                    "id": "subject-input",
+                    "type": "input",
+                    "props": {
+                      "name": "subject",
+                      "placeholder": "Photography question, feedback, etc."
+                    }
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "id": "message-field",
+            "type": "field",
+            "props": {
+              "label": "Message",
+              "required": true
+            },
+            "children": [
+              {
+                "id": "message-textarea",
+                "type": "input",
+                "props": {
+                  "name": "message",
+                  "placeholder": "Tell us what's on your mind...",
+                  "multiline": true,
+                  "rows": 6
+                }
+              }
+            ]
+          },
+          {
+            "id": "category-field",
+            "type": "field",
+            "props": {
+              "label": "What is this about?"
+            },
+            "children": [
+              {
+                "id": "category-select",
+                "type": "dropdown",
+                "props": {
+                  "name": "category",
+                  "defaultValue": "general",
+                  "options": [
+                    { "key": "general", "text": "General Inquiry" },
+                    { "key": "question", "text": "Photography Question" },
+                    { "key": "feedback", "text": "Feedback or Suggestions" },
+                    { "key": "error", "text": "Found an Error" },
+                    { "key": "collaboration", "text": "Collaboration Opportunity" }
+                  ]
+                }
+              }
+            ]
+          },
+          {
+            "id": "experience-field",
+            "type": "field",
+            "props": {
+              "label": "What is your photography experience level?"
+            },
+            "children": [
+              {
+                "id": "experience-radio",
+                "type": "radio-group",
+                "props": {
+                  "name": "experience",
+                  "options": [
+                    { "key": "beginner", "text": "Beginner (Just starting)" },
+                    { "key": "intermediate", "text": "Intermediate (A few years)" },
+                    { "key": "advanced", "text": "Advanced (Professional or hobby expert)" }
+                  ]
+                }
+              }
+            ]
+          },
+          {
+            "id": "interests-field",
+            "type": "field",
+            "props": {
+              "label": "Which photography types interest you? (Check all that apply)"
+            },
+            "children": [
+              {
+                "id": "interest-1",
+                "type": "checkbox",
+                "props": {
+                  "name": "interests",
+                  "label": "Landscape",
+                  "value": "landscape"
+                }
+              },
+              {
+                "id": "interest-2",
+                "type": "checkbox",
+                "props": {
+                  "name": "interests",
+                  "label": "Portrait",
+                  "value": "portrait"
+                }
+              },
+              {
+                "id": "interest-3",
+                "type": "checkbox",
+                "props": {
+                  "name": "interests",
+                  "label": "Wildlife",
+                  "value": "wildlife"
+                }
+              },
+              {
+                "id": "interest-4",
+                "type": "checkbox",
+                "props": {
+                  "name": "interests",
+                  "label": "Street",
+                  "value": "street"
+                }
+              },
+              {
+                "id": "interest-5",
+                "type": "checkbox",
+                "props": {
+                  "name": "interests",
+                  "label": "Macro",
+                  "value": "macro"
+                }
+              },
+              {
+                "id": "interest-6",
+                "type": "checkbox",
+                "props": {
+                  "name": "interests",
+                  "label": "Architecture",
+                  "value": "architecture"
+                }
+              }
+            ]
+          },
+          {
+            "id": "newsletter-field",
+            "type": "checkbox",
+            "props": {
+              "name": "newsletter",
+              "label": "Subscribe to our photography tips newsletter"
+            }
+          },
+          {
+            "id": "buttons",
+            "type": "stack",
+            "props": {
+              "direction": "horizontal",
+              "gap": "md",
+              "justify": "end"
+            },
+            "children": [
+              {
+                "id": "reset-btn",
+                "type": "button",
+                "props": {
+                  "label": "Clear Form",
+                  "appearance": "secondary",
+                  "onAction": "reset-form"
+                }
+              },
+              {
+                "id": "submit-btn",
+                "type": "button",
+                "props": {
+                  "label": "Send Message",
+                  "appearance": "primary",
+                  "type": "submit"
+                }
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "success-info",
+        "type": "container",
+        "props": {
+          "padding": "md"
+        },
+        "children": [
+          {
+            "id": "info-text",
+            "type": "text",
+            "props": {
+              "content": "Thank you for reaching out! We typically respond to inquiries within 24-48 hours."
+            }
+          }
+        ]
+      }
+    ]
+  }
+}

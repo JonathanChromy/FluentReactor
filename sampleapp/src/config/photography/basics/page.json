@@ -1,0 +1,122 @@
+{
+  "id": "photo-basics",
+  "title": "Photography Basics",
+  "path": "/photography/basics",
+  "layout": {
+    "id": "root",
+    "type": "stack",
+    "props": {
+      "direction": "vertical",
+      "gap": "lg",
+      "padding": "lg"
+    },
+    "children": [
+      {
+        "id": "header",
+        "type": "text",
+        "props": {
+          "content": "Photography Basics",
+          "size": 900
+        }
+      },
+      {
+        "id": "intro",
+        "type": "text",
+        "props": {
+          "content": "Every photographer starts here. Understanding the fundamentals is essential before diving into more advanced techniques."
+        }
+      },
+      {
+        "id": "section-1",
+        "type": "text",
+        "props": {
+          "content": "The Exposure Triangle",
+          "size": 800
+        }
+      },
+      {
+        "id": "triangle-desc",
+        "type": "text",
+        "props": {
+          "content": "The exposure triangle consists of three key elements: aperture, shutter speed, and ISO. These three settings work together to control how bright or dark your image appears. Mastering these is the foundation of photography."
+        }
+      },
+      {
+        "id": "section-2",
+        "type": "text",
+        "props": {
+          "content": "Understanding Your Camera",
+          "size": 800
+        }
+      },
+      {
+        "id": "camera-desc",
+        "type": "text",
+        "props": {
+          "content": "Whether you're using a smartphone, DSLR, mirrorless, or point-and-shoot camera, the principles remain the same. Familiarize yourself with your camera's menu, shooting modes, and settings before taking important photos."
+        }
+      },
+      {
+        "id": "section-3",
+        "type": "text",
+        "props": {
+          "content": "Composition Rules",
+          "size": 800
+        }
+      },
+      {
+        "id": "composition-list",
+        "type": "stack",
+        "props": {
+          "direction": "vertical",
+          "gap": "md"
+        },
+        "children": [
+          {
+            "id": "comp-1",
+            "type": "text",
+            "props": {
+              "content": "Rule of Thirds: Divide your frame into nine equal sections and place subjects along these lines"
+            }
+          },
+          {
+            "id": "comp-2",
+            "type": "text",
+            "props": {
+              "content": "Leading Lines: Use natural lines to guide the viewer's eye through the image"
+            }
+          },
+          {
+            "id": "comp-3",
+            "type": "text",
+            "props": {
+              "content": "Framing: Use natural elements to frame your subject"
+            }
+          },
+          {
+            "id": "comp-4",
+            "type": "text",
+            "props": {
+              "content": "Depth: Create depth by including foreground, midground, and background elements"
+            }
+          }
+        ]
+      },
+      {
+        "id": "section-4",
+        "type": "text",
+        "props": {
+          "content": "Getting Started",
+          "size": 800
+        }
+      },
+      {
+        "id": "start-desc",
+        "type": "text",
+        "props": {
+          "content": "The best camera is the one you have with you. Start practicing today with whatever you have available. Take thousands of photos, review them, learn from mistakes, and improve your craft. Practice is more important than expensive equipment."
+        }
+      }
+    ]
+  }
+}

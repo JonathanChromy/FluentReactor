@@ -1,0 +1,9 @@
+{
+  "id": "top-nav",
+  "items": [
+    { "id": "home", "label": "Home", "section": "home" },
+    { "id": "photography", "label": "Photography", "section": "photography" },
+    { "id": "contactform", "label": "Contact Form", "section": "contactform" }
+  ],
+  "defaultSection": "home"
+}

@@ -1,0 +1,121 @@
+{
+  "id": "photo-composition",
+  "title": "Composition",
+  "path": "/photography/composition",
+  "layout": {
+    "id": "root",
+    "type": "stack",
+    "props": {
+      "direction": "vertical",
+      "gap": "lg",
+      "padding": "lg"
+    },
+    "children": [
+      {
+        "id": "header",
+        "type": "text",
+        "props": {
+          "content": "Composition Techniques",
+          "size": 900
+        }
+      },
+      {
+        "id": "intro",
+        "type": "text",
+        "props": {
+          "content": "Strong composition separates good photos from great photos. These techniques will help you arrange elements more effectively."
+        }
+      },
+      {
+        "id": "section-1",
+        "type": "text",
+        "props": {
+          "content": "Rule of Thirds",
+          "size": 800
+        }
+      },
+      {
+        "id": "thirds-desc",
+        "type": "text",
+        "props": {
+          "content": "Imagine your frame divided into a 3x3 grid. Place important elements along these gridlines or at intersections for more dynamic compositions. This creates more tension and interest than centering your subject."
+        }
+      },
+      {
+        "id": "section-2",
+        "type": "text",
+        "props": {
+          "content": "Leading Lines",
+          "size": 800
+        }
+      },
+      {
+        "id": "lines-desc",
+        "type": "text",
+        "props": {
+          "content": "Use natural lines (roads, rivers, fences, shadows) to guide the viewer's eye toward your subject. Diagonal lines create movement, horizontal lines create calm, and vertical lines create strength."
+        }
+      },
+      {
+        "id": "section-3",
+        "type": "text",
+        "props": {
+          "content": "Depth of Field",
+          "size": 800
+        }
+      },
+      {
+        "id": "dof-desc",
+        "type": "text",
+        "props": {
+          "content": "Create depth by having a sharp subject against a blurred background (shallow depth of field) or keeping everything sharp from foreground to background (deep depth of field). Depth makes 2D images feel 3D."
+        }
+      },
+      {
+        "id": "section-4",
+        "type": "text",
+        "props": {
+          "content": "Framing",
+          "size": 800
+        }
+      },
+      {
+        "id": "framing-desc",
+        "type": "text",
+        "props": {
+          "content": "Use elements in the foreground to frame your subject. Trees, doorways, windows, or shadows can create a natural frame that draws attention to your main subject."
+        }
+      },
+      {
+        "id": "section-5",
+        "type": "text",
+        "props": {
+          "content": "Negative Space",
+          "size": 800
+        }
+      },
+      {
+        "id": "negative-desc",
+        "type": "text",
+        "props": {
+          "content": "Don't be afraid of empty space. Negative space around your subject creates emphasis and breathing room. It's a powerful compositional tool that beginners often overlook."
+        }
+      },
+      {
+        "id": "section-6",
+        "type": "text",
+        "props": {
+          "content": "Symmetry and Patterns",
+          "size": 800
+        }
+      },
+      {
+        "id": "symmetry-desc",
+        "type": "text",
+        "props": {
+          "content": "Symmetrical compositions are naturally pleasing to the eye. Look for patterns, reflections, and repeating elements. Breaking symmetry can also create compelling compositions."
+        }
+      }
+    ]
+  }
+}
