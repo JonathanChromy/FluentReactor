@@ -3,19 +3,23 @@
   "title": "General Settings",
   "path": "/settings/general",
   "layout": {
+    "id": "general-container",
     "type": "container",
     "padding": "lg",
     "children": [
       {
+        "id": "general-stack",
         "type": "stack",
         "spacing": "md",
         "children": [
           {
+            "id": "general-title",
             "type": "text",
             "variant": "title2",
             "text": "General Settings"
           },
           {
+            "id": "general-desc",
             "type": "text",
             "variant": "body",
             "text": "Configure your application settings here."

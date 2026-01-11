@@ -1,4 +1,4 @@
-import type { PageConfig } from 'fluentforms';
+import type { PageConfig } from '@fluentforms/types/page';
 
 export interface TopNavItemConfig {
   id: string;
