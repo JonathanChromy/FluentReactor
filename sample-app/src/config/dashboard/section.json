@@ -1,9 +1,0 @@
-{
-  "id": "dashboard",
-  "label": "Dashboard",
-  "items": [
-    { "id": "overview", "label": "Overview", "page": "overview" },
-    { "id": "stats", "label": "Statistics", "page": "stats" }
-  ],
-  "defaultPage": "overview"
-}

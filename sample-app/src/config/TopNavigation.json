@@ -1,9 +1,0 @@
-{
-  "id": "top-nav",
-  "items": [
-    { "id": "dashboard", "label": "Dashboard", "section": "dashboard" },
-    { "id": "tasks", "label": "Tasks", "section": "tasks" },
-    { "id": "settings", "label": "Settings", "section": "settings" }
-  ],
-  "defaultSection": "dashboard"
-}

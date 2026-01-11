@@ -1,8 +1,0 @@
-{
-  "id": "settings",
-  "label": "Settings",
-  "items": [
-    { "id": "general", "label": "General", "page": "general" }
-  ],
-  "defaultPage": "general"
-}

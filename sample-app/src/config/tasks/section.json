@@ -1,9 +1,0 @@
-{
-  "id": "tasks",
-  "label": "Tasks",
-  "items": [
-    { "id": "list", "label": "Task List", "page": "list" },
-    { "id": "create", "label": "Create Task", "page": "create" }
-  ],
-  "defaultPage": "list"
-}
