@@ -1,0 +1,27 @@
+{
+  "id": "list",
+  "title": "Task List",
+  "path": "/tasks/list",
+  "layout": {
+    "type": "container",
+    "padding": "lg",
+    "children": [
+      {
+        "type": "stack",
+        "spacing": "md",
+        "children": [
+          {
+            "type": "text",
+            "variant": "title2",
+            "text": "Task List"
+          },
+          {
+            "type": "text",
+            "variant": "body",
+            "text": "Your tasks will appear here."
+          }
+        ]
+      }
+    ]
+  }
+}

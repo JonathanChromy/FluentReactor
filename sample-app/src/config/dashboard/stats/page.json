@@ -1,0 +1,27 @@
+{
+  "id": "stats",
+  "title": "Statistics",
+  "path": "/dashboard/stats",
+  "layout": {
+    "type": "container",
+    "padding": "lg",
+    "children": [
+      {
+        "type": "stack",
+        "spacing": "md",
+        "children": [
+          {
+            "type": "text",
+            "variant": "title2",
+            "text": "Statistics Dashboard"
+          },
+          {
+            "type": "text",
+            "variant": "body",
+            "text": "Placeholder for statistics and metrics."
+          }
+        ]
+      }
+    ]
+  }
+}

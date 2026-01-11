@@ -1,0 +1,27 @@
+{
+  "id": "create",
+  "title": "Create Task",
+  "path": "/tasks/create",
+  "layout": {
+    "type": "container",
+    "padding": "lg",
+    "children": [
+      {
+        "type": "stack",
+        "spacing": "md",
+        "children": [
+          {
+            "type": "text",
+            "variant": "title2",
+            "text": "Create New Task"
+          },
+          {
+            "type": "text",
+            "variant": "body",
+            "text": "Task creation form will be here."
+          }
+        ]
+      }
+    ]
+  }
+}

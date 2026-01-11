@@ -1,0 +1,27 @@
+{
+  "id": "general",
+  "title": "General Settings",
+  "path": "/settings/general",
+  "layout": {
+    "type": "container",
+    "padding": "lg",
+    "children": [
+      {
+        "type": "stack",
+        "spacing": "md",
+        "children": [
+          {
+            "type": "text",
+            "variant": "title2",
+            "text": "General Settings"
+          },
+          {
+            "type": "text",
+            "variant": "body",
+            "text": "Configure your application settings here."
+          }
+        ]
+      }
+    ]
+  }
+}
