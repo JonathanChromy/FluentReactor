@@ -146,123 +146,6 @@ const PAGES: Record<string, PageConfig> = {
                   },
                 },
               ],
-
-              '/data-demo': {
-                id: 'data-demo-page',
-                title: 'Data Demo',
-                path: '/data-demo',
-                description: 'Async data loading demonstration',
-                layout: {
-                  id: 'data-demo-root',
-                  type: 'container',
-                  props: { maxWidth: 'lg', padding: 'lg', margin: 'auto' },
-                  children: [
-                    {
-                      id: 'data-demo-stack',
-                      type: 'stack',
-                      props: { direction: 'vertical', gap: 'lg' },
-                      children: [
-                        {
-                          id: 'data-demo-header',
-                          type: 'text',
-                          props: { content: 'Async Data Loading', size: 700, weight: 'bold' },
-                        },
-                        {
-                          id: 'data-demo-description',
-                          type: 'text',
-                          props: {
-                            content: 'Demonstrates useAsyncData hook with loading, error, and success states',
-                            size: 400,
-                          },
-                        },
-                        {
-                          id: 'data-demo-card',
-                          type: 'container',
-                          props: { padding: 'md', background: 'subtle', border: true, borderRadius: 'md' },
-                          children: [
-                            {
-                              id: 'data-demo-content',
-                              type: 'stack',
-                              props: { direction: 'vertical', gap: 'md' },
-                              children: [
-                                {
-                                  id: 'data-demo-title',
-                                  type: 'text',
-                                  props: { content: 'User Data with Refetch', size: 500, weight: 'semibold' },
-                                },
-                                {
-                                  id: 'data-demo-info',
-                                  type: 'text',
-                                  props: {
-                                    content: 'This demonstrates async data loading with a simulated 1-second API call.',
-                                    size: 300,
-                                  },
-                                },
-                              ],
-                            },
-                          ],
-                        },
-                        {
-                          id: 'button-demo-card',
-                          type: 'container',
-                          props: { padding: 'md', background: 'subtle', border: true, borderRadius: 'md' },
-                          children: [
-                            {
-                              id: 'button-demo-content',
-                              type: 'stack',
-                              props: { direction: 'vertical', gap: 'md' },
-                              children: [
-                                {
-                                  id: 'button-demo-title',
-                                  type: 'text',
-                                  props: { content: 'Action Buttons', size: 500, weight: 'semibold' },
-                                },
-                                {
-                                  id: 'button-stack',
-                                  type: 'stack',
-                                  props: { direction: 'horizontal', gap: 'sm' },
-                                  children: [
-                                    {
-                                      id: 'fetch-button',
-                                      type: 'button',
-                                      props: {
-                                        label: 'Trigger Fetch Action',
-                                        appearance: 'primary',
-                                        action: 'fetch-user',
-                                        actionData: { userId: 123 },
-                                      },
-                                    },
-                                    {
-                                      id: 'log-button',
-                                      type: 'button',
-                                      props: {
-                                        label: 'Console Log',
-                                        appearance: 'secondary',
-                                        action: 'console.log',
-                                        actionData: 'Hello from action!',
-                                      },
-                                    },
-                                    {
-                                      id: 'alert-button',
-                                      type: 'button',
-                                      props: {
-                                        label: 'Alert',
-                                        appearance: 'outline',
-                                        action: 'alert',
-                                        actionData: 'Action executed successfully!',
-                                      },
-                                    },
-                                  ],
-                                },
-                              ],
-                            },
-                          ],
-                        },
-                      ],
-                    },
-                  ],
-                },
-              },
             },
             {
               id: 'overview-card',
@@ -753,6 +636,123 @@ const PAGES: Record<string, PageConfig> = {
                         appearance: 'primary',
                         action: 'toggle-theme',
                       },
+                    },
+                  ],
+                },
+              ],
+            },
+          ],
+        },
+      ],
+    },
+  },
+
+  '/data-demo': {
+    id: 'data-demo-page',
+    title: 'Data Demo',
+    path: '/data-demo',
+    description: 'Async data loading demonstration',
+    layout: {
+      id: 'data-demo-root',
+      type: 'container',
+      props: { maxWidth: 'lg', padding: 'lg', margin: 'auto' },
+      children: [
+        {
+          id: 'data-demo-stack',
+          type: 'stack',
+          props: { direction: 'vertical', gap: 'lg' },
+          children: [
+            {
+              id: 'data-demo-header',
+              type: 'text',
+              props: { content: 'Async Data Loading', size: 700, weight: 'bold' },
+            },
+            {
+              id: 'data-demo-description',
+              type: 'text',
+              props: {
+                content: 'Demonstrates useAsyncData hook with loading, error, and success states',
+                size: 400,
+              },
+            },
+            {
+              id: 'data-demo-card',
+              type: 'container',
+              props: { padding: 'md', background: 'subtle', border: true, borderRadius: 'md' },
+              children: [
+                {
+                  id: 'data-demo-content',
+                  type: 'stack',
+                  props: { direction: 'vertical', gap: 'md' },
+                  children: [
+                    {
+                      id: 'data-demo-title',
+                      type: 'text',
+                      props: { content: 'User Data with Refetch', size: 500, weight: 'semibold' },
+                    },
+                    {
+                      id: 'data-demo-info',
+                      type: 'text',
+                      props: {
+                        content: 'This demonstrates async data loading with a simulated 1-second API call.',
+                        size: 300,
+                      },
+                    },
+                  ],
+                },
+              ],
+            },
+            {
+              id: 'button-demo-card',
+              type: 'container',
+              props: { padding: 'md', background: 'subtle', border: true, borderRadius: 'md' },
+              children: [
+                {
+                  id: 'button-demo-content',
+                  type: 'stack',
+                  props: { direction: 'vertical', gap: 'md' },
+                  children: [
+                    {
+                      id: 'button-demo-title',
+                      type: 'text',
+                      props: { content: 'Action Buttons', size: 500, weight: 'semibold' },
+                    },
+                    {
+                      id: 'button-stack',
+                      type: 'stack',
+                      props: { direction: 'horizontal', gap: 'sm' },
+                      children: [
+                        {
+                          id: 'fetch-button',
+                          type: 'button',
+                          props: {
+                            label: 'Trigger Fetch Action',
+                            appearance: 'primary',
+                            action: 'fetch-user',
+                            actionData: { userId: 123 },
+                          },
+                        },
+                        {
+                          id: 'log-button',
+                          type: 'button',
+                          props: {
+                            label: 'Console Log',
+                            appearance: 'secondary',
+                            action: 'console.log',
+                            actionData: 'Hello from action!',
+                          },
+                        },
+                        {
+                          id: 'alert-button',
+                          type: 'button',
+                          props: {
+                            label: 'Alert',
+                            appearance: 'outline',
+                            action: 'alert',
+                            actionData: 'Action executed successfully!',
+                          },
+                        },
+                      ],
                     },
                   ],
                 },
