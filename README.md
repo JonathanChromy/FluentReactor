@@ -13,8 +13,9 @@ This repository contains the **FluentForms** framework and a sample application 
 │   │   ├── widgets/    # Widget implementations
 │   │   └── pages/      # Page rendering system
 │   └── README.md       # Framework documentation
-│
-└── sample-app/         # Sample application with hierarchical config
+
+
+config
     ├── src/
     │   ├── config/     # Hierarchical JSON configuration
     │   │   ├── TopNavigation.json
