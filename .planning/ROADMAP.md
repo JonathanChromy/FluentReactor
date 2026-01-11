@@ -170,10 +170,10 @@ Key deliverables:
 **Goal**: Separate JSON configuration into hierarchical files (top nav -> section -> page)
 **Depends on**: Phase 6, Phase 8
 **Research**: Unlikely (file structure patterns)
-**Plans**: 0 plans
+**Plans**: 1 plan
 
 Plans:
-- [ ] TBD (run /gsd-plan-phase 9 to break down)
+- [ ] 09-01: Sample app with hierarchical config (TopNavigation.json → sections → pages) and config loader
 
 Key deliverables:
 - TopNavigation.json defining top-level navigation
@@ -195,4 +195,4 @@ Key deliverables:
 | 6. Page Renderer | 1/1 | Complete | 2026-01-10 |
 | 7. API Integration | 1/1 | Complete | 2026-01-10 |
 | 8. Theming | 1/1 | Complete | 2026-01-10 |
-| 9. Hierarchical JSON Config | 0/0 | Not started | - |
+| 9. Hierarchical JSON Config | 0/1 | Planned | - |
